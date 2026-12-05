@@ -19,7 +19,8 @@
 | `.claude/agents/risk-kanri.md` | リスク管理部 見張り役 | |
 | `.claude/agents/kessan-news.md` | 決算・ニュース担当 | |
 | `.claude/agents/seiseki-kensho.md` | 成績検証担当 | |
-| `data/` | 採点履歴・助言履歴(CSV) | 成績検証担当ほか |
+| `.claude/agents/senryaku-kikaku.md` | 戦略企画部(指標の改定案) | |
+| `data/` | 採点履歴・助言履歴・資産推移(CSV) | 成績検証担当ほか |
 | `portfolio/保有銘柄.md` | オーナーが今持っている銘柄 | オーナーの報告をもとに社長が更新 |
 | `portfolio/ウォッチリスト.md` | 買いを検討中の銘柄 | 社長 |
 | `reports/` | 日付ごとの調査レポート・提案書 | 社長・社員 |
