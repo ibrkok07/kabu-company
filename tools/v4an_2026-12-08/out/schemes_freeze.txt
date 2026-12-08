@@ -1,0 +1,2 @@
+5ff30534cc839347e23cb198d1acda11acdbb9d2ad22d2e177af40cde1b0fbb1  schemes.py
+凍結 2026-12-08 11:48:29(確かめる期間のデータを見る前)
