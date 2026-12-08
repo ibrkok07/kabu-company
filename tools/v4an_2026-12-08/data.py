@@ -17,7 +17,8 @@ def load_kabutore():
     return D
 def load_yahoo(code,path=None):
     p=os.path.join(path or YH,code+".csv")
-    if not os.path.exists(p): return []
+    # 最後のページまで取れた銘柄(完了印 .done)だけ使う
+    if not os.path.exists(p) or not os.path.exists(os.path.join(path or YH,code+".done")): return []
     rows={}
     for c,d,o,h,l,cl,v,adj in csv.reader(open(p)):
         o,h,l,cl,v,adj=map(float,(o,h,l,cl,v,adj))
