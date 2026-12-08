@@ -12,6 +12,10 @@ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from stats import spear
 from schemes import SCHEMES
 S=json.load(open(sys.argv[1]))["samples"]
+# 2つめの引数で規模を絞る:小型/大中(大型+中型)/作った期間の「本採点」など
+if len(sys.argv)>2:
+    G=sys.argv[2]; S=[s for s in S if ((s["grp"] in ("大型","中型")) if G=="大中" else s["grp"]==G)]
+    print("規模の絞り込み:",G,len(S),"件")
 for s in S:
     for k,f in SCHEMES.items(): s["sc_"+k]=f(s)
 dates=sorted({s["date"] for s in S}); mid=dates[len(dates)//2]

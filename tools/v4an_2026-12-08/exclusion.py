@@ -3,6 +3,10 @@
 使い方: python3 exclusion.py out/long.json"""
 import sys,os,json,random,statistics as st,collections
 S=json.load(open(sys.argv[1]))["samples"]
+# 2つめの引数で規模を絞る:小型/大中(大型+中型)/作った期間の「本採点」など
+if len(sys.argv)>2:
+    G=sys.argv[2]; S=[s for s in S if ((s["grp"] in ("大型","中型")) if G=="大中" else s["grp"]==G)]
+    print("規模の絞り込み:",G,len(S),"件")
 dates=sorted({s["date"] for s in S}); mid=dates[len(dates)//2]
 SUBS=[("全体",lambda s:True),("前半",lambda s:s["date"]<mid),("後半",lambda s:s["date"]>=mid),
       ("その後20日TOPIX上げ",lambda s:s["t20"]>0),("その後20日TOPIX下げ",lambda s:s["t20"]<=0),
