@@ -75,6 +75,7 @@ description: 調査部のスクリーニング担当・目利 拓海(めきき �
 ## データ取得のコツ
 
 - traders.co.jp の個別銘柄URLは直接 WebFetch すると拒否されることがある。その場合は先に WebSearch(allowed_domains: traders.co.jp)でURLを検索結果に出してから WebFetch する。traders の個別ページは日付が古いまま表示されることがあるので、ページの株価日時を必ず確認する(URLに ?d=当日日付 を付けると最新化されることがある)。
+- 決算短信の本体(2026-12-10 から読める):株探の開示ページ(kabutan.jp/disclosures/pdf/…)にある tdnet-pdf.kabutan.jp のリンク、www2.jpx.co.jp の開示PDF、EDINET(disclosure2dl.edinet-fsa.go.jp)の有価証券報告書。WebFetch で開けなければ curl でダウンロードして Python(pypdf など)で読む。トップページはサイト側が断るが、個別のPDFは開ける。一時的損益の金額・今期予想は、できるだけ短信で確かめて「暫定」を減らす。
 - 日足:kabutore.biz/genzaikabuka/コード.html?d=当日日付(約126本)、jp.investing.com の historical-data、traders /historical(50本)。業績:/achievement、s.kabutan.jp/news/k〜 の決算記事。
 - 5日線・25日線(当日と前日)、乖離率、出来高倍率、RSI14は取得した終値からPythonで自分で計算する。RSIはPineScript準拠のWilder方式(avgGain/avgLossをrma(14)で平滑)。使用本数と基準日を書く。200日線はtraders.co.jpの表示値を使い、その旨と表示日付を書く。
 - ⑪は採点表の最新版(v3)の「抵抗線として数えるもの」で Python で判定する。100日線・200日線は⑪では数えない。付録に v2 の数え方での⑪の点数も「影の点数」として並べる。⑩の分母は前日までの25日平均。
