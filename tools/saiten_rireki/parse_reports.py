@@ -1,0 +1,86 @@
+"""reports/screening_YYYY-MM-DD.md の付録(本採点の12項目の内訳)を読み、1銘柄1行の辞書にする。
+
+使い方(単体で確かめるとき):
+    python3 tools/saiten_rireki/parse_reports.py 2026-12-11
+"""
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+ITEMS = ["①", "②", "③", "④", "⑤", "⑥", "⑦", "⑧", "⑨", "⑩", "⑪", "⑫"]
+
+HEAD_RE = re.compile(
+    r"^### 付録\d+\.\s*(?P<name>.+?)[((](?P<code>[0-9A-Z]{4})[))]\s*総合(?P<total>\d+)点"
+    r"[((]F(?P<F>\d+)・T(?P<T>\d+)・減点(?P<gen>-?\d+)・保留(?P<hor>\d+)[))]\s*ランク(?P<rank>[A-D]\+?)"
+)
+VER_RE = re.compile(r"使用した採点表[::].*?版(v\d+)")
+CLOSE_RE = re.compile(r"株価の基準[::]\s*(\d{4}-\d{2}-\d{2})\s*終値\s*([\d,]+(?:\.\d+)?)円")
+
+
+def _score(cell):
+    cell = cell.strip()
+    if cell.startswith("保留"):
+        return 0
+    m = re.match(r"-?\d+", cell)
+    return int(m.group()) if m else None
+
+
+def parse(date):
+    path = ROOT / "reports" / f"screening_{date}.md"
+    lines = path.read_text(encoding="utf-8").splitlines()
+    text = "\n".join(lines)
+    ver = VER_RE.search(text).group(1)
+
+    # 1章のランキング表(市場・区分を取る)
+    market, kubun = {}, {}
+    for ln in lines:
+        c = [x.strip() for x in ln.split("|")]
+        if len(c) > 11 and re.fullmatch(r"\d+", c[1] or "") and re.fullmatch(r"[0-9A-Z]{4}", c[2]):
+            market.setdefault(c[2], c[4])
+            kubun.setdefault(c[2], c[10])
+
+    rows, cur, in_app = [], None, False
+    for ln in lines:
+        if ln.startswith("## "):
+            in_app = ln.startswith("## 付録")
+            cur = None
+            continue
+        if not in_app:
+            continue
+        m = HEAD_RE.match(ln)
+        if m:
+            cur = {
+                "採点日": date, "採点表の版": ver, "コード": m["code"], "銘柄名": m["name"].strip(),
+                "市場": market.get(m["code"], ""), "総合点": int(m["total"]), "ランク": m["rank"],
+                "区分": kubun.get(m["code"], ""), "F": int(m["F"]), "T": int(m["T"]),
+                "減点": int(m["gen"]), "保留数": int(m["hor"]),
+            }
+            rows.append(cur)
+            continue
+        if ln.startswith("### "):
+            cur = None
+            continue
+        if cur is None:
+            continue
+        mc = CLOSE_RE.search(ln)
+        if mc and "報告書の終値" not in cur:
+            cur["報告書の終値"] = float(mc.group(2).replace(",", ""))
+            cur["報告書の終値の日付"] = mc.group(1)
+        c = [x.strip() for x in ln.split("|")]
+        if len(c) > 3 and c[1][:1] in ITEMS and c[1][:1] not in cur:
+            cur[c[1][:1]] = _score(c[3])
+    # 点検:12項目そろっているか、F・Tの合計が合うか
+    for r in rows:
+        miss = [i for i in ITEMS if r.get(i) is None]
+        if miss:
+            raise ValueError(f"{date} {r['コード']} 項目が読めない: {miss}")
+        f, t = sum(r[i] for i in ITEMS[:5]), sum(r[i] for i in ITEMS[5:])
+        if (f, t) != (r["F"], r["T"]) or f + t + r["減点"] != r["総合点"]:
+            raise ValueError(f"{date} {r['コード']} 合計が合わない F{f}/{r['F']} T{t}/{r['T']}")
+    return rows
+
+
+if __name__ == "__main__":
+    for r in parse(sys.argv[1]):
+        print(r)
