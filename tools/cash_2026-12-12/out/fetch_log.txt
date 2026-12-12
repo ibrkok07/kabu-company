@@ -371,3 +371,5 @@
 2026-12-12T12:29:20Z kabutan 4720 ok
 2026-12-12T12:29:29Z yahoo 4720 pages=2 rows=38 ok=True
 2026-12-12T12:29:33Z kabutan 3064 ok
+2026-12-12T12:29:41Z yahoo 3064 pages=2 rows=38 ok=True
+2026-12-12T12:29:45Z kabutan 475A ok
