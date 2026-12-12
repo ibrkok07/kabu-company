@@ -805,3 +805,1367 @@
 /home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
 2026-12-12T12:29:45Z kabutan 475A ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:29:49Z yahoo 475A pages=1 rows=13 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:29:53Z kabutan 3991 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:30:02Z yahoo 3991 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:30:05Z kabutan 415A ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:30:10Z yahoo 415A pages=1 rows=15 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:30:14Z kabutan 8051 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:30:22Z yahoo 8051 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:30:26Z kabutan 5602 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:30:35Z yahoo 5602 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:30:38Z kabutan 5355 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:30:47Z yahoo 5355 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:30:51Z kabutan 5982 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:30:59Z yahoo 5982 p=2 表示できません 再試行1
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:34:03Z yahoo 5982 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:34:07Z kabutan 7777 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:34:15Z yahoo 7777 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:34:19Z kabutan 9534 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:34:28Z yahoo 9534 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:34:32Z kabutan 3607 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:34:40Z yahoo 3607 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:34:44Z kabutan 3690 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:34:52Z yahoo 3690 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:34:56Z kabutan 4762 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:35:04Z yahoo 4762 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:35:09Z kabutan 9082 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:35:17Z yahoo 9082 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:35:21Z kabutan 2464 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:35:30Z yahoo 2464 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:35:33Z kabutan 2492 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:35:42Z yahoo 2492 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:35:46Z kabutan 485A ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:35:51Z yahoo 485A pages=1 rows=13 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:35:54Z kabutan 4047 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:36:03Z yahoo 4047 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:36:07Z kabutan 4208 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:36:15Z yahoo 4208 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:36:19Z kabutan 4228 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:36:28Z yahoo 4228 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:36:32Z kabutan 6292 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:36:40Z yahoo 6292 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:36:44Z kabutan 4119 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:36:53Z yahoo 4119 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:36:56Z kabutan 6074 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:37:05Z yahoo 6074 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:37:09Z kabutan 4933 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:37:18Z yahoo 4933 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:37:22Z kabutan 3840 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:37:30Z yahoo 3840 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:37:34Z kabutan 6023 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:37:43Z yahoo 6023 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:37:47Z kabutan 8006 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:37:55Z yahoo 8006 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:37:59Z kabutan 3417 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:38:08Z yahoo 3417 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:38:12Z kabutan 3011 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:38:20Z yahoo 3011 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:38:24Z kabutan 6736 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:38:32Z yahoo 6736 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:38:36Z kabutan 4487 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:38:44Z yahoo 4487 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:38:48Z kabutan 2586 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:38:57Z yahoo 2586 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:39:01Z kabutan 6454 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:39:10Z yahoo 6454 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:39:14Z kabutan 6508 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:39:23Z yahoo 6508 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:39:27Z kabutan 6387 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:39:35Z yahoo 6387 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:39:40Z kabutan 7947 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:39:48Z yahoo 7947 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:39:53Z kabutan 8052 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:40:01Z yahoo 8052 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:40:05Z kabutan 4628 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:40:14Z yahoo 4628 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:40:19Z kabutan 3680 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:40:27Z yahoo 3680 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:40:31Z kabutan 4512 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:40:40Z yahoo 4512 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:40:44Z kabutan 6277 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:40:52Z yahoo 6277 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:40:56Z kabutan 7760 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:41:04Z yahoo 7760 p=2 表示できません 再試行1
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:44:08Z yahoo 7760 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:44:12Z kabutan 4592 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:44:21Z yahoo 4592 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:44:25Z kabutan 5133 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:44:33Z yahoo 5133 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:44:37Z kabutan 5121 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:44:46Z yahoo 5121 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:44:50Z kabutan 9639 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:44:58Z yahoo 9639 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:45:02Z kabutan 3951 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:45:11Z yahoo 3951 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:45:15Z kabutan 7351 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:45:23Z yahoo 7351 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:45:27Z kabutan 2122 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:45:35Z yahoo 2122 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:45:39Z kabutan 6444 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:45:48Z yahoo 6444 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:45:52Z kabutan 4444 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:46:01Z yahoo 4444 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:46:05Z kabutan 3694 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:46:14Z yahoo 3694 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:46:18Z kabutan 7769 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:46:26Z yahoo 7769 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:46:30Z kabutan 3020 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:46:38Z yahoo 3020 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:46:42Z kabutan 9143 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:46:51Z yahoo 9143 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:46:55Z kabutan 8226 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:47:03Z yahoo 8226 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:47:07Z kabutan 8944 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:47:16Z yahoo 8944 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:47:19Z kabutan 7992 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:47:28Z yahoo 7992 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:47:32Z kabutan 3922 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:47:41Z yahoo 3922 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:47:45Z kabutan 7916 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:47:54Z yahoo 7916 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:47:58Z kabutan 3799 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:48:06Z yahoo 3799 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:48:10Z kabutan 7279 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:48:18Z yahoo 7279 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:48:22Z kabutan 6322 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:48:31Z yahoo 6322 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:48:35Z kabutan 9270 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:48:43Z yahoo 9270 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:48:47Z kabutan 8158 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:48:55Z yahoo 8158 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:48:59Z kabutan 4177 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:49:08Z yahoo 4177 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:49:12Z kabutan 7003 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:49:20Z yahoo 7003 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:49:24Z kabutan 3950 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:49:33Z yahoo 3950 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:49:37Z kabutan 4116 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:49:45Z yahoo 4116 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:49:49Z kabutan 4406 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:49:57Z yahoo 4406 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:50:01Z kabutan 8237 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:50:10Z yahoo 8237 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:50:14Z kabutan 4479 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:50:22Z yahoo 4479 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:50:26Z kabutan 1873 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:50:34Z yahoo 1873 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:50:38Z kabutan 4287 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:50:47Z yahoo 4287 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:50:51Z kabutan 8877 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:50:59Z yahoo 8877 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:51:03Z kabutan 5570 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:51:11Z yahoo 5570 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:51:15Z kabutan 4812 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:51:24Z yahoo 4812 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:51:28Z kabutan 3964 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:51:36Z yahoo 3964 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:51:40Z kabutan 7744 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:51:49Z yahoo 7744 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:51:53Z kabutan 4923 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:52:01Z yahoo 4923 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:52:05Z kabutan 6644 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:52:13Z yahoo 6644 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:52:17Z kabutan 7975 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:52:26Z yahoo 7975 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:52:30Z kabutan 6366 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:52:33Z yahoo 6366 p=1 表示できません 再試行1
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:55:42Z yahoo 6366 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:55:47Z kabutan 4075 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:55:55Z yahoo 4075 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:56:00Z kabutan 1383 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:56:08Z yahoo 1383 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:56:13Z kabutan 4318 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:56:21Z yahoo 4318 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:56:26Z kabutan 3986 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:56:35Z yahoo 3986 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:56:39Z kabutan 7074 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:56:47Z yahoo 7074 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:56:51Z kabutan 3962 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:56:59Z yahoo 3962 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:57:04Z kabutan 7162 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:57:12Z yahoo 7162 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:57:16Z kabutan 1963 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:57:25Z yahoo 1963 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:57:28Z kabutan 6993 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:57:37Z yahoo 6993 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:57:41Z kabutan 8135 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:57:49Z yahoo 8135 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:57:53Z kabutan 3796 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:58:02Z yahoo 3796 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:58:06Z kabutan 3486 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:58:14Z yahoo 3486 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:58:18Z kabutan 1826 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:58:27Z yahoo 1826 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:58:31Z kabutan 7254 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:58:39Z yahoo 7254 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:58:43Z kabutan 4894 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:58:52Z yahoo 4894 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:58:55Z kabutan 4440 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:59:04Z yahoo 4440 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:59:08Z kabutan 6547 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:59:17Z yahoo 6547 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:59:22Z kabutan 6754 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:59:30Z yahoo 6754 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:59:34Z kabutan 3773 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T12:59:42Z yahoo 3773 p=2 表示できません 再試行1
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:02:46Z yahoo 3773 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:02:50Z kabutan 4547 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:02:59Z yahoo 4547 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:03:03Z kabutan 3911 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:03:11Z yahoo 3911 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:03:16Z kabutan 5906 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:03:24Z yahoo 5906 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:03:28Z kabutan 2579 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:03:37Z yahoo 2579 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:03:41Z kabutan 6658 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:03:49Z yahoo 6658 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:03:54Z kabutan 4109 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:04:02Z yahoo 4109 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:04:06Z kabutan 7239 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:04:14Z yahoo 7239 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:04:18Z kabutan 5136 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:04:27Z yahoo 5136 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:04:32Z kabutan 4883 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:04:40Z yahoo 4883 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:04:44Z kabutan 3204 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:04:53Z yahoo 3204 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:04:57Z kabutan 9685 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:05:05Z yahoo 9685 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:05:10Z kabutan 456A ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:05:14Z yahoo 456A pages=1 rows=14 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:05:19Z kabutan 4017 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:05:27Z yahoo 4017 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:05:31Z kabutan 3769 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:05:40Z yahoo 3769 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:05:44Z kabutan 6659 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:05:52Z yahoo 6659 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:05:56Z kabutan 4326 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:06:04Z yahoo 4326 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:06:09Z kabutan 3686 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:06:17Z yahoo 3686 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:06:21Z kabutan 7988 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:06:29Z yahoo 7988 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:06:33Z kabutan 6239 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:06:42Z yahoo 6239 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:06:46Z kabutan 5252 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:06:54Z yahoo 5252 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:06:58Z kabutan 6400 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:07:06Z yahoo 6400 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:07:10Z kabutan 3649 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:07:19Z yahoo 3649 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:07:23Z kabutan 6091 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:07:31Z yahoo 6091 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:07:35Z kabutan 4249 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:07:43Z yahoo 4249 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:07:47Z kabutan 6262 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:07:56Z yahoo 6262 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:08:00Z kabutan 7235 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:08:08Z yahoo 7235 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:08:12Z kabutan 4526 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:08:21Z yahoo 4526 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:08:25Z kabutan 6332 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:08:33Z yahoo 6332 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:08:37Z kabutan 653A ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:08:41Z yahoo 653A pages=1 rows=2 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:08:45Z kabutan 5013 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:08:54Z yahoo 5013 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:08:58Z kabutan 1976 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:09:06Z yahoo 1976 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:09:10Z kabutan 5819 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:09:19Z yahoo 5819 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:09:23Z kabutan 9362 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:09:31Z yahoo 9362 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:09:35Z kabutan 7826 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:09:44Z yahoo 7826 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:09:48Z kabutan 9024 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:09:56Z yahoo 9024 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:10:00Z kabutan 6089 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:10:08Z yahoo 6089 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:10:12Z kabutan 3175 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:10:21Z yahoo 3175 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:10:25Z kabutan 9369 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:10:33Z yahoo 9369 p=2 表示できません 再試行1
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:13:37Z yahoo 9369 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:13:41Z kabutan 7292 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:13:50Z yahoo 7292 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:13:54Z kabutan 3375 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:14:02Z yahoo 3375 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:14:06Z kabutan 7673 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:14:15Z yahoo 7673 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:14:19Z kabutan 3969 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:14:28Z yahoo 3969 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:14:32Z kabutan 5337 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:14:41Z yahoo 5337 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:14:45Z kabutan 7377 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:14:54Z yahoo 7377 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:14:58Z kabutan 7746 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:15:06Z yahoo 7746 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:15:10Z kabutan 3880 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:15:19Z yahoo 3880 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:15:23Z kabutan 2935 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:15:31Z yahoo 2935 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:15:35Z kabutan 2480 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:15:43Z yahoo 2480 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:15:48Z kabutan 9158 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:15:56Z yahoo 9158 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:16:00Z kabutan 5803 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:16:08Z yahoo 5803 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:16:12Z kabutan 4543 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:16:21Z yahoo 4543 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:16:25Z kabutan 9854 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:16:33Z yahoo 9854 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:16:37Z kabutan 4612 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:16:46Z yahoo 4612 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:16:50Z kabutan 4932 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:16:59Z yahoo 4932 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:17:04Z kabutan 9216 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:17:12Z yahoo 9216 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:17:16Z kabutan 9468 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:17:24Z yahoo 9468 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:17:28Z kabutan 3321 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:17:37Z yahoo 3321 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:17:41Z kabutan 2195 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:17:49Z yahoo 2195 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:17:53Z kabutan 7722 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:18:01Z yahoo 7722 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:18:05Z kabutan 6787 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:18:13Z yahoo 6787 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:18:17Z kabutan 9476 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:18:26Z yahoo 9476 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:18:30Z kabutan 7545 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:18:39Z yahoo 7545 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:18:42Z kabutan 9233 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:18:51Z yahoo 9233 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:18:55Z kabutan 2349 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:19:03Z yahoo 2349 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:19:08Z kabutan 9993 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:19:16Z yahoo 9993 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:19:20Z kabutan 6159 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:19:28Z yahoo 6159 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:19:32Z kabutan 6494 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:19:40Z yahoo 6494 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:19:44Z kabutan 4427 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:19:53Z yahoo 4427 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:19:57Z kabutan 4922 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:20:06Z yahoo 4922 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:20:10Z kabutan 2217 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:20:18Z yahoo 2217 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:20:22Z kabutan 1787 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:20:30Z yahoo 1787 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:20:34Z kabutan 7083 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:20:43Z yahoo 7083 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:20:47Z kabutan 7463 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:20:55Z yahoo 7463 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:20:59Z kabutan 7865 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:21:07Z yahoo 7865 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:21:12Z kabutan 7561 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:21:20Z yahoo 7561 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:21:24Z kabutan 4378 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:21:33Z yahoo 4378 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:21:37Z kabutan 8860 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:21:45Z yahoo 8860 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:21:49Z kabutan 1941 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:21:57Z yahoo 1941 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:22:01Z kabutan 4718 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:22:10Z yahoo 4718 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:22:13Z kabutan 3093 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:22:22Z yahoo 3093 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:22:26Z kabutan 1783 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:22:34Z yahoo 1783 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:22:38Z kabutan 7276 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:22:46Z yahoo 7276 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:22:50Z kabutan 4061 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:22:59Z yahoo 4061 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:23:03Z kabutan 4203 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:23:11Z yahoo 4203 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:23:15Z kabutan 3997 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:23:23Z yahoo 3997 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:23:27Z kabutan 6503 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:23:36Z yahoo 6503 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:23:40Z kabutan 4395 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:23:48Z yahoo 4395 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:23:52Z kabutan 7067 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:24:00Z yahoo 7067 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:24:04Z kabutan 6301 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:24:12Z yahoo 6301 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:24:16Z kabutan 6952 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:24:25Z yahoo 6952 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:24:29Z kabutan 8996 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:24:37Z yahoo 8996 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:24:41Z kabutan 5918 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:24:49Z yahoo 5918 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:24:53Z kabutan 9743 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:25:01Z yahoo 9743 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:25:05Z kabutan 7057 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:25:14Z yahoo 7057 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:25:18Z kabutan 1716 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:25:26Z yahoo 1716 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:25:30Z kabutan 4013 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:25:38Z yahoo 4013 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:25:42Z kabutan 3185 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:25:50Z yahoo 3185 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:25:54Z kabutan 3992 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:26:03Z yahoo 3992 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:26:07Z kabutan 7896 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:26:15Z yahoo 7896 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:26:19Z kabutan 2127 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:26:27Z yahoo 2127 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:26:31Z kabutan 189A ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:26:40Z yahoo 189A pages=2 rows=31 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:26:44Z kabutan 4990 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:26:52Z yahoo 4990 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:26:56Z kabutan 6794 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:27:04Z yahoo 6794 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:27:08Z kabutan 9346 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:27:17Z yahoo 9346 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:27:21Z kabutan 4849 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:27:29Z yahoo 4849 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:27:34Z kabutan 2206 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:27:43Z yahoo 2206 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:27:47Z kabutan 6615 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:27:56Z yahoo 6615 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:27:59Z kabutan 4120 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:28:08Z yahoo 4120 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:28:12Z kabutan 8103 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:28:20Z yahoo 8103 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:28:24Z kabutan 3359 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:28:33Z yahoo 3359 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:28:37Z kabutan 8835 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:28:45Z yahoo 8835 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:28:49Z kabutan 3452 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:28:57Z yahoo 3452 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:29:01Z kabutan 6099 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:29:10Z yahoo 6099 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:29:14Z kabutan 4238 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:29:22Z yahoo 4238 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:29:26Z kabutan 5243 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:29:34Z yahoo 5243 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:29:38Z kabutan 6584 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:29:47Z yahoo 6584 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:29:51Z kabutan 6772 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:29:59Z yahoo 6772 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:30:04Z kabutan 9835 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:30:12Z yahoo 9835 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:30:16Z kabutan 9661 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:30:25Z yahoo 9661 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:30:29Z kabutan 4231 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:30:37Z yahoo 4231 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:30:41Z kabutan 3577 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:30:49Z yahoo 3577 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:30:53Z kabutan 142A ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:31:02Z yahoo 142A pages=2 rows=34 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:31:06Z kabutan 3076 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:31:14Z yahoo 3076 pages=2 rows=38 ok=True
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:31:18Z kabutan 6157 ok
+/home/user/kabu-company/tools/cash_2026-12-12/fetch.py:17: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-12T13:31:26Z yahoo 6157 pages=2 rows=38 ok=True
+2026-12-12T13:31:26Z 打ち切り(時間)。次は 2932 から
+2026-12-12T13:31:26Z 終了

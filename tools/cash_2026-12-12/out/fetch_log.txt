@@ -373,3 +373,1258 @@
 2026-12-12T12:29:33Z kabutan 3064 ok
 2026-12-12T12:29:41Z yahoo 3064 pages=2 rows=38 ok=True
 2026-12-12T12:29:45Z kabutan 475A ok
+2026-12-12T12:29:49Z yahoo 475A pages=1 rows=13 ok=True
+2026-12-12T12:29:53Z kabutan 3991 ok
+2026-12-12T12:30:02Z yahoo 3991 pages=2 rows=38 ok=True
+2026-12-12T12:30:05Z kabutan 415A ok
+2026-12-12T12:30:10Z yahoo 415A pages=1 rows=15 ok=True
+2026-12-12T12:30:14Z kabutan 8051 ok
+2026-12-12T12:30:22Z yahoo 8051 pages=2 rows=38 ok=True
+2026-12-12T12:30:26Z kabutan 5602 ok
+2026-12-12T12:30:35Z yahoo 5602 pages=2 rows=38 ok=True
+2026-12-12T12:30:38Z kabutan 5355 ok
+2026-12-12T12:30:47Z yahoo 5355 pages=2 rows=38 ok=True
+2026-12-12T12:30:51Z kabutan 5982 ok
+2026-12-12T12:30:59Z yahoo 5982 p=2 表示できません 再試行1
+2026-12-12T12:34:03Z yahoo 5982 pages=2 rows=38 ok=True
+2026-12-12T12:34:07Z kabutan 7777 ok
+2026-12-12T12:34:15Z yahoo 7777 pages=2 rows=38 ok=True
+2026-12-12T12:34:19Z kabutan 9534 ok
+2026-12-12T12:34:28Z yahoo 9534 pages=2 rows=38 ok=True
+2026-12-12T12:34:32Z kabutan 3607 ok
+2026-12-12T12:34:40Z yahoo 3607 pages=2 rows=38 ok=True
+2026-12-12T12:34:44Z kabutan 3690 ok
+2026-12-12T12:34:52Z yahoo 3690 pages=2 rows=38 ok=True
+2026-12-12T12:34:56Z kabutan 4762 ok
+2026-12-12T12:35:04Z yahoo 4762 pages=2 rows=38 ok=True
+2026-12-12T12:35:09Z kabutan 9082 ok
+2026-12-12T12:35:17Z yahoo 9082 pages=2 rows=38 ok=True
+2026-12-12T12:35:21Z kabutan 2464 ok
+2026-12-12T12:35:30Z yahoo 2464 pages=2 rows=38 ok=True
+2026-12-12T12:35:33Z kabutan 2492 ok
+2026-12-12T12:35:42Z yahoo 2492 pages=2 rows=38 ok=True
+2026-12-12T12:35:46Z kabutan 485A ok
+2026-12-12T12:35:51Z yahoo 485A pages=1 rows=13 ok=True
+2026-12-12T12:35:54Z kabutan 4047 ok
+2026-12-12T12:36:03Z yahoo 4047 pages=2 rows=38 ok=True
+2026-12-12T12:36:07Z kabutan 4208 ok
+2026-12-12T12:36:15Z yahoo 4208 pages=2 rows=38 ok=True
+2026-12-12T12:36:19Z kabutan 4228 ok
+2026-12-12T12:36:28Z yahoo 4228 pages=2 rows=38 ok=True
+2026-12-12T12:36:32Z kabutan 6292 ok
+2026-12-12T12:36:40Z yahoo 6292 pages=2 rows=38 ok=True
+2026-12-12T12:36:44Z kabutan 4119 ok
+2026-12-12T12:36:53Z yahoo 4119 pages=2 rows=38 ok=True
+2026-12-12T12:36:56Z kabutan 6074 ok
+2026-12-12T12:37:05Z yahoo 6074 pages=2 rows=38 ok=True
+2026-12-12T12:37:09Z kabutan 4933 ok
+2026-12-12T12:37:18Z yahoo 4933 pages=2 rows=38 ok=True
+2026-12-12T12:37:22Z kabutan 3840 ok
+2026-12-12T12:37:30Z yahoo 3840 pages=2 rows=38 ok=True
+2026-12-12T12:37:34Z kabutan 6023 ok
+2026-12-12T12:37:43Z yahoo 6023 pages=2 rows=38 ok=True
+2026-12-12T12:37:47Z kabutan 8006 ok
+2026-12-12T12:37:55Z yahoo 8006 pages=2 rows=38 ok=True
+2026-12-12T12:37:59Z kabutan 3417 ok
+2026-12-12T12:38:08Z yahoo 3417 pages=2 rows=38 ok=True
+2026-12-12T12:38:12Z kabutan 3011 ok
+2026-12-12T12:38:20Z yahoo 3011 pages=2 rows=38 ok=True
+2026-12-12T12:38:24Z kabutan 6736 ok
+2026-12-12T12:38:32Z yahoo 6736 pages=2 rows=38 ok=True
+2026-12-12T12:38:36Z kabutan 4487 ok
+2026-12-12T12:38:44Z yahoo 4487 pages=2 rows=38 ok=True
+2026-12-12T12:38:48Z kabutan 2586 ok
+2026-12-12T12:38:57Z yahoo 2586 pages=2 rows=38 ok=True
+2026-12-12T12:39:01Z kabutan 6454 ok
+2026-12-12T12:39:10Z yahoo 6454 pages=2 rows=38 ok=True
+2026-12-12T12:39:14Z kabutan 6508 ok
+2026-12-12T12:39:23Z yahoo 6508 pages=2 rows=38 ok=True
+2026-12-12T12:39:27Z kabutan 6387 ok
+2026-12-12T12:39:35Z yahoo 6387 pages=2 rows=38 ok=True
+2026-12-12T12:39:40Z kabutan 7947 ok
+2026-12-12T12:39:48Z yahoo 7947 pages=2 rows=38 ok=True
+2026-12-12T12:39:53Z kabutan 8052 ok
+2026-12-12T12:40:01Z yahoo 8052 pages=2 rows=38 ok=True
+2026-12-12T12:40:05Z kabutan 4628 ok
+2026-12-12T12:40:14Z yahoo 4628 pages=2 rows=38 ok=True
+2026-12-12T12:40:19Z kabutan 3680 ok
+2026-12-12T12:40:27Z yahoo 3680 pages=2 rows=38 ok=True
+2026-12-12T12:40:31Z kabutan 4512 ok
+2026-12-12T12:40:40Z yahoo 4512 pages=2 rows=38 ok=True
+2026-12-12T12:40:44Z kabutan 6277 ok
+2026-12-12T12:40:52Z yahoo 6277 pages=2 rows=38 ok=True
+2026-12-12T12:40:56Z kabutan 7760 ok
+2026-12-12T12:41:04Z yahoo 7760 p=2 表示できません 再試行1
+2026-12-12T12:44:08Z yahoo 7760 pages=2 rows=38 ok=True
+2026-12-12T12:44:12Z kabutan 4592 ok
+2026-12-12T12:44:21Z yahoo 4592 pages=2 rows=38 ok=True
+2026-12-12T12:44:25Z kabutan 5133 ok
+2026-12-12T12:44:33Z yahoo 5133 pages=2 rows=38 ok=True
+2026-12-12T12:44:37Z kabutan 5121 ok
+2026-12-12T12:44:46Z yahoo 5121 pages=2 rows=38 ok=True
+2026-12-12T12:44:50Z kabutan 9639 ok
+2026-12-12T12:44:58Z yahoo 9639 pages=2 rows=38 ok=True
+2026-12-12T12:45:02Z kabutan 3951 ok
+2026-12-12T12:45:11Z yahoo 3951 pages=2 rows=38 ok=True
+2026-12-12T12:45:15Z kabutan 7351 ok
+2026-12-12T12:45:23Z yahoo 7351 pages=2 rows=38 ok=True
+2026-12-12T12:45:27Z kabutan 2122 ok
+2026-12-12T12:45:35Z yahoo 2122 pages=2 rows=38 ok=True
+2026-12-12T12:45:39Z kabutan 6444 ok
+2026-12-12T12:45:48Z yahoo 6444 pages=2 rows=38 ok=True
+2026-12-12T12:45:52Z kabutan 4444 ok
+2026-12-12T12:46:01Z yahoo 4444 pages=2 rows=38 ok=True
+2026-12-12T12:46:05Z kabutan 3694 ok
+2026-12-12T12:46:14Z yahoo 3694 pages=2 rows=38 ok=True
+2026-12-12T12:46:18Z kabutan 7769 ok
+2026-12-12T12:46:26Z yahoo 7769 pages=2 rows=38 ok=True
+2026-12-12T12:46:30Z kabutan 3020 ok
+2026-12-12T12:46:38Z yahoo 3020 pages=2 rows=38 ok=True
+2026-12-12T12:46:42Z kabutan 9143 ok
+2026-12-12T12:46:51Z yahoo 9143 pages=2 rows=38 ok=True
+2026-12-12T12:46:55Z kabutan 8226 ok
+2026-12-12T12:47:03Z yahoo 8226 pages=2 rows=38 ok=True
+2026-12-12T12:47:07Z kabutan 8944 ok
+2026-12-12T12:47:16Z yahoo 8944 pages=2 rows=38 ok=True
+2026-12-12T12:47:19Z kabutan 7992 ok
+2026-12-12T12:47:28Z yahoo 7992 pages=2 rows=38 ok=True
+2026-12-12T12:47:32Z kabutan 3922 ok
+2026-12-12T12:47:41Z yahoo 3922 pages=2 rows=38 ok=True
+2026-12-12T12:47:45Z kabutan 7916 ok
+2026-12-12T12:47:54Z yahoo 7916 pages=2 rows=38 ok=True
+2026-12-12T12:47:58Z kabutan 3799 ok
+2026-12-12T12:48:06Z yahoo 3799 pages=2 rows=38 ok=True
+2026-12-12T12:48:10Z kabutan 7279 ok
+2026-12-12T12:48:18Z yahoo 7279 pages=2 rows=38 ok=True
+2026-12-12T12:48:22Z kabutan 6322 ok
+2026-12-12T12:48:31Z yahoo 6322 pages=2 rows=38 ok=True
+2026-12-12T12:48:35Z kabutan 9270 ok
+2026-12-12T12:48:43Z yahoo 9270 pages=2 rows=38 ok=True
+2026-12-12T12:48:47Z kabutan 8158 ok
+2026-12-12T12:48:55Z yahoo 8158 pages=2 rows=38 ok=True
+2026-12-12T12:48:59Z kabutan 4177 ok
+2026-12-12T12:49:08Z yahoo 4177 pages=2 rows=38 ok=True
+2026-12-12T12:49:12Z kabutan 7003 ok
+2026-12-12T12:49:20Z yahoo 7003 pages=2 rows=38 ok=True
+2026-12-12T12:49:24Z kabutan 3950 ok
+2026-12-12T12:49:33Z yahoo 3950 pages=2 rows=38 ok=True
+2026-12-12T12:49:37Z kabutan 4116 ok
+2026-12-12T12:49:45Z yahoo 4116 pages=2 rows=38 ok=True
+2026-12-12T12:49:49Z kabutan 4406 ok
+2026-12-12T12:49:57Z yahoo 4406 pages=2 rows=38 ok=True
+2026-12-12T12:50:01Z kabutan 8237 ok
+2026-12-12T12:50:10Z yahoo 8237 pages=2 rows=38 ok=True
+2026-12-12T12:50:14Z kabutan 4479 ok
+2026-12-12T12:50:22Z yahoo 4479 pages=2 rows=38 ok=True
+2026-12-12T12:50:26Z kabutan 1873 ok
+2026-12-12T12:50:34Z yahoo 1873 pages=2 rows=38 ok=True
+2026-12-12T12:50:38Z kabutan 4287 ok
+2026-12-12T12:50:47Z yahoo 4287 pages=2 rows=38 ok=True
+2026-12-12T12:50:51Z kabutan 8877 ok
+2026-12-12T12:50:59Z yahoo 8877 pages=2 rows=38 ok=True
+2026-12-12T12:51:03Z kabutan 5570 ok
+2026-12-12T12:51:11Z yahoo 5570 pages=2 rows=38 ok=True
+2026-12-12T12:51:15Z kabutan 4812 ok
+2026-12-12T12:51:24Z yahoo 4812 pages=2 rows=38 ok=True
+2026-12-12T12:51:28Z kabutan 3964 ok
+2026-12-12T12:51:36Z yahoo 3964 pages=2 rows=38 ok=True
+2026-12-12T12:51:40Z kabutan 7744 ok
+2026-12-12T12:51:49Z yahoo 7744 pages=2 rows=38 ok=True
+2026-12-12T12:51:53Z kabutan 4923 ok
+2026-12-12T12:52:01Z yahoo 4923 pages=2 rows=38 ok=True
+2026-12-12T12:52:05Z kabutan 6644 ok
+2026-12-12T12:52:13Z yahoo 6644 pages=2 rows=38 ok=True
+2026-12-12T12:52:17Z kabutan 7975 ok
+2026-12-12T12:52:26Z yahoo 7975 pages=2 rows=38 ok=True
+2026-12-12T12:52:30Z kabutan 6366 ok
+2026-12-12T12:52:33Z yahoo 6366 p=1 表示できません 再試行1
+2026-12-12T12:55:42Z yahoo 6366 pages=2 rows=38 ok=True
+2026-12-12T12:55:47Z kabutan 4075 ok
+2026-12-12T12:55:55Z yahoo 4075 pages=2 rows=38 ok=True
+2026-12-12T12:56:00Z kabutan 1383 ok
+2026-12-12T12:56:08Z yahoo 1383 pages=2 rows=38 ok=True
+2026-12-12T12:56:13Z kabutan 4318 ok
+2026-12-12T12:56:21Z yahoo 4318 pages=2 rows=38 ok=True
+2026-12-12T12:56:26Z kabutan 3986 ok
+2026-12-12T12:56:35Z yahoo 3986 pages=2 rows=38 ok=True
+2026-12-12T12:56:39Z kabutan 7074 ok
+2026-12-12T12:56:47Z yahoo 7074 pages=2 rows=38 ok=True
+2026-12-12T12:56:51Z kabutan 3962 ok
+2026-12-12T12:56:59Z yahoo 3962 pages=2 rows=38 ok=True
+2026-12-12T12:57:04Z kabutan 7162 ok
+2026-12-12T12:57:12Z yahoo 7162 pages=2 rows=38 ok=True
+2026-12-12T12:57:16Z kabutan 1963 ok
+2026-12-12T12:57:25Z yahoo 1963 pages=2 rows=38 ok=True
+2026-12-12T12:57:28Z kabutan 6993 ok
+2026-12-12T12:57:37Z yahoo 6993 pages=2 rows=38 ok=True
+2026-12-12T12:57:41Z kabutan 8135 ok
+2026-12-12T12:57:49Z yahoo 8135 pages=2 rows=38 ok=True
+2026-12-12T12:57:53Z kabutan 3796 ok
+2026-12-12T12:58:02Z yahoo 3796 pages=2 rows=38 ok=True
+2026-12-12T12:58:06Z kabutan 3486 ok
+2026-12-12T12:58:14Z yahoo 3486 pages=2 rows=38 ok=True
+2026-12-12T12:58:18Z kabutan 1826 ok
+2026-12-12T12:58:27Z yahoo 1826 pages=2 rows=38 ok=True
+2026-12-12T12:58:31Z kabutan 7254 ok
+2026-12-12T12:58:39Z yahoo 7254 pages=2 rows=38 ok=True
+2026-12-12T12:58:43Z kabutan 4894 ok
+2026-12-12T12:58:52Z yahoo 4894 pages=2 rows=38 ok=True
+2026-12-12T12:58:55Z kabutan 4440 ok
+2026-12-12T12:59:04Z yahoo 4440 pages=2 rows=38 ok=True
+2026-12-12T12:59:08Z kabutan 6547 ok
+2026-12-12T12:59:17Z yahoo 6547 pages=2 rows=38 ok=True
+2026-12-12T12:59:22Z kabutan 6754 ok
+2026-12-12T12:59:30Z yahoo 6754 pages=2 rows=38 ok=True
+2026-12-12T12:59:34Z kabutan 3773 ok
+2026-12-12T12:59:42Z yahoo 3773 p=2 表示できません 再試行1
+2026-12-12T13:02:46Z yahoo 3773 pages=2 rows=38 ok=True
+2026-12-12T13:02:50Z kabutan 4547 ok
+2026-12-12T13:02:59Z yahoo 4547 pages=2 rows=38 ok=True
+2026-12-12T13:03:03Z kabutan 3911 ok
+2026-12-12T13:03:11Z yahoo 3911 pages=2 rows=38 ok=True
+2026-12-12T13:03:16Z kabutan 5906 ok
+2026-12-12T13:03:24Z yahoo 5906 pages=2 rows=38 ok=True
+2026-12-12T13:03:28Z kabutan 2579 ok
+2026-12-12T13:03:37Z yahoo 2579 pages=2 rows=38 ok=True
+2026-12-12T13:03:41Z kabutan 6658 ok
+2026-12-12T13:03:49Z yahoo 6658 pages=2 rows=38 ok=True
+2026-12-12T13:03:54Z kabutan 4109 ok
+2026-12-12T13:04:02Z yahoo 4109 pages=2 rows=38 ok=True
+2026-12-12T13:04:06Z kabutan 7239 ok
+2026-12-12T13:04:14Z yahoo 7239 pages=2 rows=38 ok=True
+2026-12-12T13:04:18Z kabutan 5136 ok
+2026-12-12T13:04:27Z yahoo 5136 pages=2 rows=38 ok=True
+2026-12-12T13:04:32Z kabutan 4883 ok
+2026-12-12T13:04:40Z yahoo 4883 pages=2 rows=38 ok=True
+2026-12-12T13:04:44Z kabutan 3204 ok
+2026-12-12T13:04:53Z yahoo 3204 pages=2 rows=38 ok=True
+2026-12-12T13:04:57Z kabutan 9685 ok
+2026-12-12T13:05:05Z yahoo 9685 pages=2 rows=38 ok=True
+2026-12-12T13:05:10Z kabutan 456A ok
+2026-12-12T13:05:14Z yahoo 456A pages=1 rows=14 ok=True
+2026-12-12T13:05:19Z kabutan 4017 ok
+2026-12-12T13:05:27Z yahoo 4017 pages=2 rows=38 ok=True
+2026-12-12T13:05:31Z kabutan 3769 ok
+2026-12-12T13:05:40Z yahoo 3769 pages=2 rows=38 ok=True
+2026-12-12T13:05:44Z kabutan 6659 ok
+2026-12-12T13:05:52Z yahoo 6659 pages=2 rows=38 ok=True
+2026-12-12T13:05:56Z kabutan 4326 ok
+2026-12-12T13:06:04Z yahoo 4326 pages=2 rows=38 ok=True
+2026-12-12T13:06:09Z kabutan 3686 ok
+2026-12-12T13:06:17Z yahoo 3686 pages=2 rows=38 ok=True
+2026-12-12T13:06:21Z kabutan 7988 ok
+2026-12-12T13:06:29Z yahoo 7988 pages=2 rows=38 ok=True
+2026-12-12T13:06:33Z kabutan 6239 ok
+2026-12-12T13:06:42Z yahoo 6239 pages=2 rows=38 ok=True
+2026-12-12T13:06:46Z kabutan 5252 ok
+2026-12-12T13:06:54Z yahoo 5252 pages=2 rows=38 ok=True
+2026-12-12T13:06:58Z kabutan 6400 ok
+2026-12-12T13:07:06Z yahoo 6400 pages=2 rows=38 ok=True
+2026-12-12T13:07:10Z kabutan 3649 ok
+2026-12-12T13:07:19Z yahoo 3649 pages=2 rows=38 ok=True
+2026-12-12T13:07:23Z kabutan 6091 ok
+2026-12-12T13:07:31Z yahoo 6091 pages=2 rows=38 ok=True
+2026-12-12T13:07:35Z kabutan 4249 ok
+2026-12-12T13:07:43Z yahoo 4249 pages=2 rows=38 ok=True
+2026-12-12T13:07:47Z kabutan 6262 ok
+2026-12-12T13:07:56Z yahoo 6262 pages=2 rows=38 ok=True
+2026-12-12T13:08:00Z kabutan 7235 ok
+2026-12-12T13:08:08Z yahoo 7235 pages=2 rows=38 ok=True
+2026-12-12T13:08:12Z kabutan 4526 ok
+2026-12-12T13:08:21Z yahoo 4526 pages=2 rows=38 ok=True
+2026-12-12T13:08:25Z kabutan 6332 ok
+2026-12-12T13:08:33Z yahoo 6332 pages=2 rows=38 ok=True
+2026-12-12T13:08:37Z kabutan 653A ok
+2026-12-12T13:08:41Z yahoo 653A pages=1 rows=2 ok=True
+2026-12-12T13:08:45Z kabutan 5013 ok
+2026-12-12T13:08:54Z yahoo 5013 pages=2 rows=38 ok=True
+2026-12-12T13:08:58Z kabutan 1976 ok
+2026-12-12T13:09:06Z yahoo 1976 pages=2 rows=38 ok=True
+2026-12-12T13:09:10Z kabutan 5819 ok
+2026-12-12T13:09:19Z yahoo 5819 pages=2 rows=38 ok=True
+2026-12-12T13:09:23Z kabutan 9362 ok
+2026-12-12T13:09:31Z yahoo 9362 pages=2 rows=38 ok=True
+2026-12-12T13:09:35Z kabutan 7826 ok
+2026-12-12T13:09:44Z yahoo 7826 pages=2 rows=38 ok=True
+2026-12-12T13:09:48Z kabutan 9024 ok
+2026-12-12T13:09:56Z yahoo 9024 pages=2 rows=38 ok=True
+2026-12-12T13:10:00Z kabutan 6089 ok
+2026-12-12T13:10:08Z yahoo 6089 pages=2 rows=38 ok=True
+2026-12-12T13:10:12Z kabutan 3175 ok
+2026-12-12T13:10:21Z yahoo 3175 pages=2 rows=38 ok=True
+2026-12-12T13:10:25Z kabutan 9369 ok
+2026-12-12T13:10:33Z yahoo 9369 p=2 表示できません 再試行1
+2026-12-12T13:13:37Z yahoo 9369 pages=2 rows=38 ok=True
+2026-12-12T13:13:41Z kabutan 7292 ok
+2026-12-12T13:13:50Z yahoo 7292 pages=2 rows=38 ok=True
+2026-12-12T13:13:54Z kabutan 3375 ok
+2026-12-12T13:14:02Z yahoo 3375 pages=2 rows=38 ok=True
+2026-12-12T13:14:06Z kabutan 7673 ok
+2026-12-12T13:14:15Z yahoo 7673 pages=2 rows=38 ok=True
+2026-12-12T13:14:19Z kabutan 3969 ok
+2026-12-12T13:14:28Z yahoo 3969 pages=2 rows=38 ok=True
+2026-12-12T13:14:32Z kabutan 5337 ok
+2026-12-12T13:14:41Z yahoo 5337 pages=2 rows=38 ok=True
+2026-12-12T13:14:45Z kabutan 7377 ok
+2026-12-12T13:14:54Z yahoo 7377 pages=2 rows=38 ok=True
+2026-12-12T13:14:58Z kabutan 7746 ok
+2026-12-12T13:15:06Z yahoo 7746 pages=2 rows=38 ok=True
+2026-12-12T13:15:10Z kabutan 3880 ok
+2026-12-12T13:15:19Z yahoo 3880 pages=2 rows=38 ok=True
+2026-12-12T13:15:23Z kabutan 2935 ok
+2026-12-12T13:15:31Z yahoo 2935 pages=2 rows=38 ok=True
+2026-12-12T13:15:35Z kabutan 2480 ok
+2026-12-12T13:15:43Z yahoo 2480 pages=2 rows=38 ok=True
+2026-12-12T13:15:48Z kabutan 9158 ok
+2026-12-12T13:15:56Z yahoo 9158 pages=2 rows=38 ok=True
+2026-12-12T13:16:00Z kabutan 5803 ok
+2026-12-12T13:16:08Z yahoo 5803 pages=2 rows=38 ok=True
+2026-12-12T13:16:12Z kabutan 4543 ok
+2026-12-12T13:16:21Z yahoo 4543 pages=2 rows=38 ok=True
+2026-12-12T13:16:25Z kabutan 9854 ok
+2026-12-12T13:16:33Z yahoo 9854 pages=2 rows=38 ok=True
+2026-12-12T13:16:37Z kabutan 4612 ok
+2026-12-12T13:16:46Z yahoo 4612 pages=2 rows=38 ok=True
+2026-12-12T13:16:50Z kabutan 4932 ok
+2026-12-12T13:16:59Z yahoo 4932 pages=2 rows=38 ok=True
+2026-12-12T13:17:04Z kabutan 9216 ok
+2026-12-12T13:17:12Z yahoo 9216 pages=2 rows=38 ok=True
+2026-12-12T13:17:16Z kabutan 9468 ok
+2026-12-12T13:17:24Z yahoo 9468 pages=2 rows=38 ok=True
+2026-12-12T13:17:28Z kabutan 3321 ok
+2026-12-12T13:17:37Z yahoo 3321 pages=2 rows=38 ok=True
+2026-12-12T13:17:41Z kabutan 2195 ok
+2026-12-12T13:17:49Z yahoo 2195 pages=2 rows=38 ok=True
+2026-12-12T13:17:53Z kabutan 7722 ok
+2026-12-12T13:18:01Z yahoo 7722 pages=2 rows=38 ok=True
+2026-12-12T13:18:05Z kabutan 6787 ok
+2026-12-12T13:18:13Z yahoo 6787 pages=2 rows=38 ok=True
+2026-12-12T13:18:17Z kabutan 9476 ok
+2026-12-12T13:18:26Z yahoo 9476 pages=2 rows=38 ok=True
+2026-12-12T13:18:30Z kabutan 7545 ok
+2026-12-12T13:18:39Z yahoo 7545 pages=2 rows=38 ok=True
+2026-12-12T13:18:42Z kabutan 9233 ok
+2026-12-12T13:18:51Z yahoo 9233 pages=2 rows=38 ok=True
+2026-12-12T13:18:55Z kabutan 2349 ok
+2026-12-12T13:19:03Z yahoo 2349 pages=2 rows=38 ok=True
+2026-12-12T13:19:08Z kabutan 9993 ok
+2026-12-12T13:19:16Z yahoo 9993 pages=2 rows=38 ok=True
+2026-12-12T13:19:20Z kabutan 6159 ok
+2026-12-12T13:19:28Z yahoo 6159 pages=2 rows=38 ok=True
+2026-12-12T13:19:32Z kabutan 6494 ok
+2026-12-12T13:19:40Z yahoo 6494 pages=2 rows=38 ok=True
+2026-12-12T13:19:44Z kabutan 4427 ok
+2026-12-12T13:19:53Z yahoo 4427 pages=2 rows=38 ok=True
+2026-12-12T13:19:57Z kabutan 4922 ok
+2026-12-12T13:20:06Z yahoo 4922 pages=2 rows=38 ok=True
+2026-12-12T13:20:10Z kabutan 2217 ok
+2026-12-12T13:20:18Z yahoo 2217 pages=2 rows=38 ok=True
+2026-12-12T13:20:22Z kabutan 1787 ok
+2026-12-12T13:20:30Z yahoo 1787 pages=2 rows=38 ok=True
+2026-12-12T13:20:34Z kabutan 7083 ok
+2026-12-12T13:20:43Z yahoo 7083 pages=2 rows=38 ok=True
+2026-12-12T13:20:47Z kabutan 7463 ok
+2026-12-12T13:20:55Z yahoo 7463 pages=2 rows=38 ok=True
+2026-12-12T13:20:59Z kabutan 7865 ok
+2026-12-12T13:21:07Z yahoo 7865 pages=2 rows=38 ok=True
+2026-12-12T13:21:12Z kabutan 7561 ok
+2026-12-12T13:21:20Z yahoo 7561 pages=2 rows=38 ok=True
+2026-12-12T13:21:24Z kabutan 4378 ok
+2026-12-12T13:21:33Z yahoo 4378 pages=2 rows=38 ok=True
+2026-12-12T13:21:37Z kabutan 8860 ok
+2026-12-12T13:21:45Z yahoo 8860 pages=2 rows=38 ok=True
+2026-12-12T13:21:49Z kabutan 1941 ok
+2026-12-12T13:21:57Z yahoo 1941 pages=2 rows=38 ok=True
+2026-12-12T13:22:01Z kabutan 4718 ok
+2026-12-12T13:22:10Z yahoo 4718 pages=2 rows=38 ok=True
+2026-12-12T13:22:13Z kabutan 3093 ok
+2026-12-12T13:22:22Z yahoo 3093 pages=2 rows=38 ok=True
+2026-12-12T13:22:26Z kabutan 1783 ok
+2026-12-12T13:22:34Z yahoo 1783 pages=2 rows=38 ok=True
+2026-12-12T13:22:38Z kabutan 7276 ok
+2026-12-12T13:22:46Z yahoo 7276 pages=2 rows=38 ok=True
+2026-12-12T13:22:50Z kabutan 4061 ok
+2026-12-12T13:22:59Z yahoo 4061 pages=2 rows=38 ok=True
+2026-12-12T13:23:03Z kabutan 4203 ok
+2026-12-12T13:23:11Z yahoo 4203 pages=2 rows=38 ok=True
+2026-12-12T13:23:15Z kabutan 3997 ok
+2026-12-12T13:23:23Z yahoo 3997 pages=2 rows=38 ok=True
+2026-12-12T13:23:27Z kabutan 6503 ok
+2026-12-12T13:23:36Z yahoo 6503 pages=2 rows=38 ok=True
+2026-12-12T13:23:40Z kabutan 4395 ok
+2026-12-12T13:23:48Z yahoo 4395 pages=2 rows=38 ok=True
+2026-12-12T13:23:52Z kabutan 7067 ok
+2026-12-12T13:24:00Z yahoo 7067 pages=2 rows=38 ok=True
+2026-12-12T13:24:04Z kabutan 6301 ok
+2026-12-12T13:24:12Z yahoo 6301 pages=2 rows=38 ok=True
+2026-12-12T13:24:16Z kabutan 6952 ok
+2026-12-12T13:24:25Z yahoo 6952 pages=2 rows=38 ok=True
+2026-12-12T13:24:29Z kabutan 8996 ok
+2026-12-12T13:24:37Z yahoo 8996 pages=2 rows=38 ok=True
+2026-12-12T13:24:41Z kabutan 5918 ok
+2026-12-12T13:24:49Z yahoo 5918 pages=2 rows=38 ok=True
+2026-12-12T13:24:53Z kabutan 9743 ok
+2026-12-12T13:25:01Z yahoo 9743 pages=2 rows=38 ok=True
+2026-12-12T13:25:05Z kabutan 7057 ok
+2026-12-12T13:25:14Z yahoo 7057 pages=2 rows=38 ok=True
+2026-12-12T13:25:18Z kabutan 1716 ok
+2026-12-12T13:25:26Z yahoo 1716 pages=2 rows=38 ok=True
+2026-12-12T13:25:30Z kabutan 4013 ok
+2026-12-12T13:25:38Z yahoo 4013 pages=2 rows=38 ok=True
+2026-12-12T13:25:42Z kabutan 3185 ok
+2026-12-12T13:25:50Z yahoo 3185 pages=2 rows=38 ok=True
+2026-12-12T13:25:54Z kabutan 3992 ok
+2026-12-12T13:26:03Z yahoo 3992 pages=2 rows=38 ok=True
+2026-12-12T13:26:07Z kabutan 7896 ok
+2026-12-12T13:26:15Z yahoo 7896 pages=2 rows=38 ok=True
+2026-12-12T13:26:19Z kabutan 2127 ok
+2026-12-12T13:26:27Z yahoo 2127 pages=2 rows=38 ok=True
+2026-12-12T13:26:31Z kabutan 189A ok
+2026-12-12T13:26:40Z yahoo 189A pages=2 rows=31 ok=True
+2026-12-12T13:26:44Z kabutan 4990 ok
+2026-12-12T13:26:52Z yahoo 4990 pages=2 rows=38 ok=True
+2026-12-12T13:26:56Z kabutan 6794 ok
+2026-12-12T13:27:04Z yahoo 6794 pages=2 rows=38 ok=True
+2026-12-12T13:27:08Z kabutan 9346 ok
+2026-12-12T13:27:17Z yahoo 9346 pages=2 rows=38 ok=True
+2026-12-12T13:27:21Z kabutan 4849 ok
+2026-12-12T13:27:29Z yahoo 4849 pages=2 rows=38 ok=True
+2026-12-12T13:27:34Z kabutan 2206 ok
+2026-12-12T13:27:43Z yahoo 2206 pages=2 rows=38 ok=True
+2026-12-12T13:27:47Z kabutan 6615 ok
+2026-12-12T13:27:56Z yahoo 6615 pages=2 rows=38 ok=True
+2026-12-12T13:27:59Z kabutan 4120 ok
+2026-12-12T13:28:08Z yahoo 4120 pages=2 rows=38 ok=True
+2026-12-12T13:28:12Z kabutan 8103 ok
+2026-12-12T13:28:20Z yahoo 8103 pages=2 rows=38 ok=True
+2026-12-12T13:28:24Z kabutan 3359 ok
+2026-12-12T13:28:33Z yahoo 3359 pages=2 rows=38 ok=True
+2026-12-12T13:28:37Z kabutan 8835 ok
+2026-12-12T13:28:45Z yahoo 8835 pages=2 rows=38 ok=True
+2026-12-12T13:28:49Z kabutan 3452 ok
+2026-12-12T13:28:57Z yahoo 3452 pages=2 rows=38 ok=True
+2026-12-12T13:29:01Z kabutan 6099 ok
+2026-12-12T13:29:10Z yahoo 6099 pages=2 rows=38 ok=True
+2026-12-12T13:29:14Z kabutan 4238 ok
+2026-12-12T13:29:22Z yahoo 4238 pages=2 rows=38 ok=True
+2026-12-12T13:29:26Z kabutan 5243 ok
+2026-12-12T13:29:34Z yahoo 5243 pages=2 rows=38 ok=True
+2026-12-12T13:29:38Z kabutan 6584 ok
+2026-12-12T13:29:47Z yahoo 6584 pages=2 rows=38 ok=True
+2026-12-12T13:29:51Z kabutan 6772 ok
+2026-12-12T13:29:59Z yahoo 6772 pages=2 rows=38 ok=True
+2026-12-12T13:30:04Z kabutan 9835 ok
+2026-12-12T13:30:12Z yahoo 9835 pages=2 rows=38 ok=True
+2026-12-12T13:30:16Z kabutan 9661 ok
+2026-12-12T13:30:25Z yahoo 9661 pages=2 rows=38 ok=True
+2026-12-12T13:30:29Z kabutan 4231 ok
+2026-12-12T13:30:37Z yahoo 4231 pages=2 rows=38 ok=True
+2026-12-12T13:30:41Z kabutan 3577 ok
+2026-12-12T13:30:49Z yahoo 3577 pages=2 rows=38 ok=True
+2026-12-12T13:30:53Z kabutan 142A ok
+2026-12-12T13:31:02Z yahoo 142A pages=2 rows=34 ok=True
+2026-12-12T13:31:06Z kabutan 3076 ok
+2026-12-12T13:31:14Z yahoo 3076 pages=2 rows=38 ok=True
+2026-12-12T13:31:18Z kabutan 6157 ok
+2026-12-12T13:31:26Z yahoo 6157 pages=2 rows=38 ok=True
+2026-12-12T13:31:26Z 打ち切り(時間)。次は 2932 から
+2026-12-12T13:31:26Z 終了
+2026-12-12T13:31:31Z 開始 kind=both 銘柄数=805 打ち切り=105.0分
+2026-12-12T13:31:35Z kabutan 2932 ok
+2026-12-12T13:31:43Z yahoo 2932 pages=2 rows=38 ok=True
+2026-12-12T13:31:47Z kabutan 2286 ok
+2026-12-12T13:31:56Z yahoo 2286 pages=2 rows=38 ok=True
+2026-12-12T13:32:00Z kabutan 3138 ok
+2026-12-12T13:32:09Z yahoo 3138 pages=2 rows=38 ok=True
+2026-12-12T13:32:13Z kabutan 6803 ok
+2026-12-12T13:32:22Z yahoo 6803 pages=2 rows=38 ok=True
+2026-12-12T13:32:26Z kabutan 7236 ok
+2026-12-12T13:32:34Z yahoo 7236 pages=2 rows=38 ok=True
+2026-12-12T13:32:39Z kabutan 4563 ok
+2026-12-12T13:32:47Z yahoo 4563 pages=2 rows=38 ok=True
+2026-12-12T13:32:52Z kabutan 3494 ok
+2026-12-12T13:33:00Z yahoo 3494 pages=2 rows=38 ok=True
+2026-12-12T13:33:04Z kabutan 3068 ok
+2026-12-12T13:33:12Z yahoo 3068 pages=2 rows=38 ok=True
+2026-12-12T13:33:16Z kabutan 5302 ok
+2026-12-12T13:33:25Z yahoo 5302 pages=2 rows=38 ok=True
+2026-12-12T13:33:29Z kabutan 9888 ok
+2026-12-12T13:33:37Z yahoo 9888 pages=2 rows=38 ok=True
+2026-12-12T13:33:41Z kabutan 8125 ok
+2026-12-12T13:33:50Z yahoo 8125 pages=2 rows=38 ok=True
+2026-12-12T13:33:54Z kabutan 7906 ok
+2026-12-12T13:34:02Z yahoo 7906 pages=2 rows=38 ok=True
+2026-12-12T13:34:06Z kabutan 2198 ok
+2026-12-12T13:34:14Z yahoo 2198 pages=2 rows=38 ok=True
+2026-12-12T13:34:18Z kabutan 9065 ok
+2026-12-12T13:34:27Z yahoo 9065 pages=2 rows=38 ok=True
+2026-12-12T13:34:31Z kabutan 4558 ok
+2026-12-12T13:34:39Z yahoo 4558 pages=2 rows=38 ok=True
+2026-12-12T13:34:43Z kabutan 2435 ok
+2026-12-12T13:34:51Z yahoo 2435 pages=2 rows=38 ok=True
+2026-12-12T13:34:55Z kabutan 9240 ok
+2026-12-12T13:35:04Z yahoo 9240 pages=2 rows=38 ok=True
+2026-12-12T13:35:08Z kabutan 4004 ok
+2026-12-12T13:35:16Z yahoo 4004 pages=2 rows=38 ok=True
+2026-12-12T13:35:20Z kabutan 7596 ok
+2026-12-12T13:35:29Z yahoo 7596 pages=2 rows=38 ok=True
+2026-12-12T13:35:33Z kabutan 6577 ok
+2026-12-12T13:35:41Z yahoo 6577 pages=2 rows=38 ok=True
+2026-12-12T13:35:45Z kabutan 2752 ok
+2026-12-12T13:35:53Z yahoo 2752 pages=2 rows=38 ok=True
+2026-12-12T13:35:57Z kabutan 1736 ok
+2026-12-12T13:36:06Z yahoo 1736 pages=2 rows=38 ok=True
+2026-12-12T13:36:10Z kabutan 9245 ok
+2026-12-12T13:36:19Z yahoo 9245 pages=2 rows=38 ok=True
+2026-12-12T13:36:23Z kabutan 5287 ok
+2026-12-12T13:36:31Z yahoo 5287 pages=2 rows=38 ok=True
+2026-12-12T13:36:35Z kabutan 9425 ok
+2026-12-12T13:36:44Z yahoo 9425 pages=2 rows=38 ok=True
+2026-12-12T13:36:48Z kabutan 4323 ok
+2026-12-12T13:36:57Z yahoo 4323 pages=2 rows=38 ok=True
+2026-12-12T13:37:01Z kabutan 6184 ok
+2026-12-12T13:37:09Z yahoo 6184 pages=2 rows=38 ok=True
+2026-12-12T13:37:13Z kabutan 9250 ok
+2026-12-12T13:37:21Z yahoo 9250 pages=2 rows=38 ok=True
+2026-12-12T13:37:26Z kabutan 5232 ok
+2026-12-12T13:37:34Z yahoo 5232 pages=2 rows=38 ok=True
+2026-12-12T13:37:38Z kabutan 4486 ok
+2026-12-12T13:37:46Z yahoo 4486 pages=2 rows=38 ok=True
+2026-12-12T13:37:50Z kabutan 2376 ok
+2026-12-12T13:37:59Z yahoo 2376 pages=2 rows=38 ok=True
+2026-12-12T13:38:03Z kabutan 6103 ok
+2026-12-12T13:38:11Z yahoo 6103 pages=2 rows=38 ok=True
+2026-12-12T13:38:15Z kabutan 5138 ok
+2026-12-12T13:38:24Z yahoo 5138 pages=2 rows=38 ok=True
+2026-12-12T13:38:28Z kabutan 4635 ok
+2026-12-12T13:38:37Z yahoo 4635 pages=2 rows=38 ok=True
+2026-12-12T13:38:41Z kabutan 3405 ok
+2026-12-12T13:38:49Z yahoo 3405 pages=2 rows=38 ok=True
+2026-12-12T13:38:54Z kabutan 2212 ok
+2026-12-12T13:39:02Z yahoo 2212 pages=2 rows=38 ok=True
+2026-12-12T13:39:06Z kabutan 6196 ok
+2026-12-12T13:39:14Z yahoo 6196 pages=2 rows=38 ok=True
+2026-12-12T13:39:19Z kabutan 2179 ok
+2026-12-12T13:39:27Z yahoo 2179 pages=2 rows=38 ok=True
+2026-12-12T13:39:31Z kabutan 6579 ok
+2026-12-12T13:39:40Z yahoo 6579 pages=2 rows=38 ok=True
+2026-12-12T13:39:44Z kabutan 5990 ok
+2026-12-12T13:39:52Z yahoo 5990 pages=2 rows=38 ok=True
+2026-12-12T13:39:56Z kabutan 2805 ok
+2026-12-12T13:40:05Z yahoo 2805 pages=2 rows=38 ok=True
+2026-12-12T13:40:09Z kabutan 2477 ok
+2026-12-12T13:40:17Z yahoo 2477 pages=2 rows=38 ok=True
+2026-12-12T13:40:21Z kabutan 7482 ok
+2026-12-12T13:40:29Z yahoo 7482 pages=2 rows=38 ok=True
+2026-12-12T13:40:33Z kabutan 625A ok
+2026-12-12T13:40:37Z yahoo 625A pages=1 rows=4 ok=True
+2026-12-12T13:40:41Z kabutan 9908 ok
+2026-12-12T13:40:50Z yahoo 9908 pages=2 rows=38 ok=True
+2026-12-12T13:40:54Z kabutan 9360 ok
+2026-12-12T13:41:02Z yahoo 9360 p=2 表示できません 再試行1
+2026-12-12T13:44:07Z yahoo 9360 pages=2 rows=38 ok=True
+2026-12-12T13:44:11Z kabutan 8016 ok
+2026-12-12T13:44:19Z yahoo 8016 pages=2 rows=38 ok=True
+2026-12-12T13:44:23Z kabutan 6497 ok
+2026-12-12T13:44:32Z yahoo 6497 pages=2 rows=38 ok=True
+2026-12-12T13:44:36Z kabutan 7928 ok
+2026-12-12T13:44:44Z yahoo 7928 pages=2 rows=38 ok=True
+2026-12-12T13:44:48Z kabutan 9229 ok
+2026-12-12T13:44:56Z yahoo 9229 pages=2 rows=38 ok=True
+2026-12-12T13:45:00Z kabutan 2209 ok
+2026-12-12T13:45:09Z yahoo 2209 pages=2 rows=38 ok=True
+2026-12-12T13:45:13Z kabutan 8946 ok
+2026-12-12T13:45:21Z yahoo 8946 pages=2 rows=38 ok=True
+2026-12-12T13:45:25Z kabutan 5026 ok
+2026-12-12T13:45:34Z yahoo 5026 pages=2 rows=38 ok=True
+2026-12-12T13:45:38Z kabutan 7080 ok
+2026-12-12T13:45:47Z yahoo 7080 pages=2 rows=38 ok=True
+2026-12-12T13:45:50Z kabutan 4170 ok
+2026-12-12T13:45:59Z yahoo 4170 pages=2 rows=38 ok=True
+2026-12-12T13:46:03Z kabutan 627A ok
+2026-12-12T13:46:07Z yahoo 627A pages=1 rows=4 ok=True
+2026-12-12T13:46:11Z kabutan 4175 ok
+2026-12-12T13:46:19Z yahoo 4175 pages=2 rows=38 ok=True
+2026-12-12T13:46:23Z kabutan 6360 ok
+2026-12-12T13:46:31Z yahoo 6360 pages=2 rows=38 ok=True
+2026-12-12T13:46:35Z kabutan 2924 ok
+2026-12-12T13:46:44Z yahoo 2924 pages=2 rows=38 ok=True
+2026-12-12T13:46:47Z kabutan 1333 ok
+2026-12-12T13:46:56Z yahoo 1333 pages=2 rows=38 ok=True
+2026-12-12T13:47:00Z kabutan 1820 ok
+2026-12-12T13:47:08Z yahoo 1820 pages=2 rows=38 ok=True
+2026-12-12T13:47:12Z kabutan 4229 ok
+2026-12-12T13:47:21Z yahoo 4229 pages=2 rows=38 ok=True
+2026-12-12T13:47:25Z kabutan 3998 ok
+2026-12-12T13:47:33Z yahoo 3998 pages=2 rows=38 ok=True
+2026-12-12T13:47:37Z kabutan 9074 ok
+2026-12-12T13:47:46Z yahoo 9074 pages=2 rows=38 ok=True
+2026-12-12T13:47:50Z kabutan 8022 ok
+2026-12-12T13:47:59Z yahoo 8022 pages=2 rows=38 ok=True
+2026-12-12T13:48:03Z kabutan 7212 ok
+2026-12-12T13:48:11Z yahoo 7212 pages=2 rows=38 ok=True
+2026-12-12T13:48:15Z kabutan 7604 ok
+2026-12-12T13:48:24Z yahoo 7604 pages=2 rows=38 ok=True
+2026-12-12T13:48:27Z kabutan 7643 ok
+2026-12-12T13:48:35Z yahoo 7643 p=2 表示できません 再試行1
+2026-12-12T13:51:40Z yahoo 7643 pages=2 rows=38 ok=True
+2026-12-12T13:51:44Z kabutan 9987 ok
+2026-12-12T13:51:53Z yahoo 9987 pages=2 rows=38 ok=True
+2026-12-12T13:51:57Z kabutan 5943 ok
+2026-12-12T13:52:06Z yahoo 5943 pages=2 rows=38 ok=True
+2026-12-12T13:52:10Z kabutan 8260 ok
+2026-12-12T13:52:19Z yahoo 8260 pages=2 rows=38 ok=True
+2026-12-12T13:52:23Z kabutan 6635 ok
+2026-12-12T13:52:32Z yahoo 6635 pages=2 rows=38 ok=True
+2026-12-12T13:52:36Z kabutan 6703 ok
+2026-12-12T13:52:45Z yahoo 6703 pages=2 rows=38 ok=True
+2026-12-12T13:52:49Z kabutan 9272 ok
+2026-12-12T13:52:58Z yahoo 9272 pages=2 rows=38 ok=True
+2026-12-12T13:53:02Z kabutan 6850 ok
+2026-12-12T13:53:10Z yahoo 6850 pages=2 rows=38 ok=True
+2026-12-12T13:53:14Z kabutan 3553 ok
+2026-12-12T13:53:23Z yahoo 3553 pages=2 rows=38 ok=True
+2026-12-12T13:53:27Z kabutan 6929 ok
+2026-12-12T13:53:36Z yahoo 6929 pages=2 rows=38 ok=True
+2026-12-12T13:53:41Z kabutan 5204 ok
+2026-12-12T13:53:49Z yahoo 5204 pages=2 rows=38 ok=True
+2026-12-12T13:53:53Z kabutan 7780 ok
+2026-12-12T13:54:02Z yahoo 7780 pages=2 rows=38 ok=True
+2026-12-12T13:54:05Z kabutan 4151 ok
+2026-12-12T13:54:14Z yahoo 4151 pages=2 rows=38 ok=True
+2026-12-12T13:54:18Z kabutan 1401 ok
+2026-12-12T13:54:26Z yahoo 1401 pages=2 rows=38 ok=True
+2026-12-12T13:54:30Z kabutan 2742 ok
+2026-12-12T13:54:39Z yahoo 2742 pages=2 rows=38 ok=True
+2026-12-12T13:54:43Z kabutan 3839 ok
+2026-12-12T13:54:52Z yahoo 3839 pages=2 rows=38 ok=True
+2026-12-12T13:54:56Z kabutan 6848 ok
+2026-12-12T13:55:04Z yahoo 6848 pages=2 rows=38 ok=True
+2026-12-12T13:55:08Z kabutan 4464 ok
+2026-12-12T13:55:17Z yahoo 4464 pages=2 rows=38 ok=True
+2026-12-12T13:55:21Z kabutan 194A ok
+2026-12-12T13:55:29Z yahoo 194A pages=2 rows=31 ok=True
+2026-12-12T13:55:34Z kabutan 7299 ok
+2026-12-12T13:55:42Z yahoo 7299 pages=2 rows=38 ok=True
+2026-12-12T13:55:47Z kabutan 3834 ok
+2026-12-12T13:55:55Z yahoo 3834 pages=2 rows=38 ok=True
+2026-12-12T13:56:00Z kabutan 3496 ok
+2026-12-12T13:56:08Z yahoo 3496 pages=2 rows=38 ok=True
+2026-12-12T13:56:13Z kabutan 5932 ok
+2026-12-12T13:56:21Z yahoo 5932 pages=2 rows=38 ok=True
+2026-12-12T13:56:26Z kabutan 5532 ok
+2026-12-12T13:56:34Z yahoo 5532 pages=2 rows=38 ok=True
+2026-12-12T13:56:38Z kabutan 6961 ok
+2026-12-12T13:56:47Z yahoo 6961 pages=2 rows=38 ok=True
+2026-12-12T13:56:50Z kabutan 3802 ok
+2026-12-12T13:56:59Z yahoo 3802 pages=2 rows=38 ok=True
+2026-12-12T13:57:04Z kabutan 1833 ok
+2026-12-12T13:57:12Z yahoo 1833 pages=2 rows=38 ok=True
+2026-12-12T13:57:16Z kabutan 5034 ok
+2026-12-12T13:57:25Z yahoo 5034 pages=2 rows=38 ok=True
+2026-12-12T13:57:29Z kabutan 6045 ok
+2026-12-12T13:57:37Z yahoo 6045 p=2 表示できません 再試行1
+2026-12-12T14:00:41Z yahoo 6045 pages=2 rows=38 ok=True
+2026-12-12T14:00:45Z kabutan 2767 ok
+2026-12-12T14:00:53Z yahoo 2767 pages=2 rows=38 ok=True
+2026-12-12T14:00:57Z kabutan 7030 ok
+2026-12-12T14:01:06Z yahoo 7030 pages=2 rows=38 ok=True
+2026-12-12T14:01:10Z kabutan 4975 ok
+2026-12-12T14:01:18Z yahoo 4975 pages=2 rows=38 ok=True
+2026-12-12T14:01:23Z kabutan 7038 ok
+2026-12-12T14:01:31Z yahoo 7038 pages=2 rows=38 ok=True
+2026-12-12T14:01:36Z kabutan 6473 ok
+2026-12-12T14:01:44Z yahoo 6473 pages=2 rows=38 ok=True
+2026-12-12T14:01:48Z kabutan 8999 ok
+2026-12-12T14:01:57Z yahoo 8999 pages=2 rows=38 ok=True
+2026-12-12T14:02:01Z kabutan 4928 ok
+2026-12-12T14:02:09Z yahoo 4928 pages=2 rows=38 ok=True
+2026-12-12T14:02:13Z kabutan 9519 ok
+2026-12-12T14:02:17Z yahoo 9519 p=1 表示できません 再試行1
+2026-12-12T14:05:26Z yahoo 9519 pages=2 rows=38 ok=True
+2026-12-12T14:05:30Z kabutan 7036 ok
+2026-12-12T14:05:38Z yahoo 7036 pages=2 rows=38 ok=True
+2026-12-12T14:05:43Z kabutan 7372 ok
+2026-12-12T14:05:52Z yahoo 7372 pages=2 rows=38 ok=True
+2026-12-12T14:05:56Z kabutan 589A ok
+2026-12-12T14:06:00Z yahoo 589A pages=1 rows=7 ok=True
+2026-12-12T14:06:04Z kabutan 4293 ok
+2026-12-12T14:06:12Z yahoo 4293 pages=2 rows=38 ok=True
+2026-12-12T14:06:16Z kabutan 3396 ok
+2026-12-12T14:06:25Z yahoo 3396 pages=2 rows=38 ok=True
+2026-12-12T14:06:29Z kabutan 2281 ok
+2026-12-12T14:06:37Z yahoo 2281 pages=2 rows=38 ok=True
+2026-12-12T14:06:41Z kabutan 505A ok
+2026-12-12T14:06:46Z yahoo 505A pages=1 rows=11 ok=True
+2026-12-12T14:06:50Z kabutan 6616 ok
+2026-12-12T14:06:58Z yahoo 6616 pages=2 rows=38 ok=True
+2026-12-12T14:07:02Z kabutan 2429 ok
+2026-12-12T14:07:11Z yahoo 2429 pages=2 rows=38 ok=True
+2026-12-12T14:07:14Z kabutan 7073 ok
+2026-12-12T14:07:23Z yahoo 7073 pages=2 rows=38 ok=True
+2026-12-12T14:07:27Z kabutan 6958 ok
+2026-12-12T14:07:35Z yahoo 6958 pages=2 rows=38 ok=True
+2026-12-12T14:07:39Z kabutan 2288 ok
+2026-12-12T14:07:43Z yahoo 2288 p=1 表示できません 再試行1
+2026-12-12T14:10:51Z yahoo 2288 pages=2 rows=38 ok=True
+2026-12-12T14:10:55Z kabutan 7522 ok
+2026-12-12T14:11:04Z yahoo 7522 pages=2 rows=38 ok=True
+2026-12-12T14:11:09Z kabutan 9104 ok
+2026-12-12T14:11:17Z yahoo 9104 pages=2 rows=38 ok=True
+2026-12-12T14:11:22Z kabutan 7043 ok
+2026-12-12T14:11:30Z yahoo 7043 pages=2 rows=38 ok=True
+2026-12-12T14:11:34Z kabutan 5599 ok
+2026-12-12T14:11:43Z yahoo 5599 pages=2 rows=37 ok=True
+2026-12-12T14:11:47Z kabutan 4743 ok
+2026-12-12T14:11:56Z yahoo 4743 pages=2 rows=38 ok=True
+2026-12-12T14:12:00Z kabutan 3174 ok
+2026-12-12T14:12:08Z yahoo 3174 pages=2 rows=38 ok=True
+2026-12-12T14:12:13Z kabutan 5870 ok
+2026-12-12T14:12:21Z yahoo 5870 pages=2 rows=37 ok=True
+2026-12-12T14:12:25Z kabutan 9031 ok
+2026-12-12T14:12:34Z yahoo 9031 pages=2 rows=38 ok=True
+2026-12-12T14:12:38Z kabutan 4165 ok
+2026-12-12T14:12:46Z yahoo 4165 pages=2 rows=38 ok=True
+2026-12-12T14:12:51Z kabutan 7246 ok
+2026-12-12T14:13:02Z yahoo 7246 pages=2 rows=38 ok=True
+2026-12-12T14:13:06Z kabutan 3445 ok
+2026-12-12T14:13:14Z yahoo 3445 pages=2 rows=38 ok=True
+2026-12-12T14:13:19Z kabutan 9766 ok
+2026-12-12T14:13:28Z yahoo 9766 pages=2 rows=38 ok=True
+2026-12-12T14:13:32Z kabutan 4272 ok
+2026-12-12T14:13:40Z yahoo 4272 pages=2 rows=38 ok=True
+2026-12-12T14:13:45Z kabutan 3069 ok
+2026-12-12T14:13:53Z yahoo 3069 pages=2 rows=38 ok=True
+2026-12-12T14:13:57Z kabutan 9236 ok
+2026-12-12T14:14:06Z yahoo 9236 pages=2 rows=38 ok=True
+2026-12-12T14:14:10Z kabutan 1911 ok
+2026-12-12T14:14:18Z yahoo 1911 pages=2 rows=38 ok=True
+2026-12-12T14:14:22Z kabutan 3002 ok
+2026-12-12T14:14:30Z yahoo 3002 pages=2 rows=38 ok=True
+2026-12-12T14:14:34Z kabutan 9404 ok
+2026-12-12T14:14:43Z yahoo 9404 pages=2 rows=38 ok=True
+2026-12-12T14:14:47Z kabutan 1379 ok
+2026-12-12T14:14:55Z yahoo 1379 pages=2 rows=38 ok=True
+2026-12-12T14:14:59Z kabutan 2293 ok
+2026-12-12T14:15:08Z yahoo 2293 pages=2 rows=38 ok=True
+2026-12-12T14:15:12Z kabutan 1793 ok
+2026-12-12T14:15:20Z yahoo 1793 pages=2 rows=38 ok=True
+2026-12-12T14:15:24Z kabutan 8919 ok
+2026-12-12T14:15:33Z yahoo 8919 pages=2 rows=38 ok=True
+2026-12-12T14:15:37Z kabutan 3387 ok
+2026-12-12T14:15:46Z yahoo 3387 pages=2 rows=38 ok=True
+2026-12-12T14:15:50Z kabutan 197A ok
+2026-12-12T14:15:58Z yahoo 197A pages=2 rows=31 ok=True
+2026-12-12T14:16:02Z kabutan 6999 ok
+2026-12-12T14:16:10Z yahoo 6999 pages=2 rows=38 ok=True
+2026-12-12T14:16:14Z kabutan 3360 ok
+2026-12-12T14:16:23Z yahoo 3360 pages=2 rows=38 ok=True
+2026-12-12T14:16:26Z kabutan 9265 ok
+2026-12-12T14:16:35Z yahoo 9265 pages=2 rows=38 ok=True
+2026-12-12T14:16:39Z kabutan 2926 ok
+2026-12-12T14:16:47Z yahoo 2926 pages=2 rows=38 ok=True
+2026-12-12T14:16:51Z kabutan 575A 失敗(表が取れない) size=81547
+2026-12-12T14:16:55Z yahoo 575A pages=1 rows=7 ok=True
+2026-12-12T14:16:59Z kabutan 4179 ok
+2026-12-12T14:17:08Z yahoo 4179 pages=2 rows=38 ok=True
+2026-12-12T14:17:12Z kabutan 6525 ok
+2026-12-12T14:17:20Z yahoo 6525 pages=2 rows=38 ok=True
+2026-12-12T14:17:24Z kabutan 3903 ok
+2026-12-12T14:17:32Z yahoo 3903 pages=2 rows=38 ok=True
+2026-12-12T14:17:36Z kabutan 7527 ok
+2026-12-12T14:17:45Z yahoo 7527 pages=2 rows=38 ok=True
+2026-12-12T14:17:49Z kabutan 7218 ok
+2026-12-12T14:17:58Z yahoo 7218 pages=2 rows=38 ok=True
+2026-12-12T14:18:02Z kabutan 6480 ok
+2026-12-12T14:18:10Z yahoo 6480 pages=2 rows=38 ok=True
+2026-12-12T14:18:14Z kabutan 8185 ok
+2026-12-12T14:18:22Z yahoo 8185 pages=2 rows=38 ok=True
+2026-12-12T14:18:26Z kabutan 8173 ok
+2026-12-12T14:18:35Z yahoo 8173 pages=2 rows=38 ok=True
+2026-12-12T14:18:39Z kabutan 168A ok
+2026-12-12T14:18:48Z yahoo 168A pages=2 rows=33 ok=True
+2026-12-12T14:18:52Z kabutan 3446 ok
+2026-12-12T14:19:01Z yahoo 3446 pages=2 rows=38 ok=True
+2026-12-12T14:19:05Z kabutan 6594 ok
+2026-12-12T14:19:13Z yahoo 6594 pages=2 rows=38 ok=True
+2026-12-12T14:19:18Z kabutan 2108 ok
+2026-12-12T14:19:26Z yahoo 2108 pages=2 rows=38 ok=True
+2026-12-12T14:19:31Z kabutan 4188 ok
+2026-12-12T14:19:39Z yahoo 4188 pages=2 rows=38 ok=True
+2026-12-12T14:19:44Z kabutan 7373 ok
+2026-12-12T14:19:52Z yahoo 7373 pages=2 rows=38 ok=True
+2026-12-12T14:19:57Z kabutan 2673 ok
+2026-12-12T14:20:05Z yahoo 2673 pages=2 rows=38 ok=True
+2026-12-12T14:20:09Z kabutan 4506 ok
+2026-12-12T14:20:17Z yahoo 4506 pages=2 rows=38 ok=True
+2026-12-12T14:20:21Z kabutan 3416 ok
+2026-12-12T14:20:30Z yahoo 3416 pages=2 rows=38 ok=True
+2026-12-12T14:20:34Z kabutan 3548 ok
+2026-12-12T14:20:43Z yahoo 3548 pages=2 rows=38 ok=True
+2026-12-12T14:20:47Z kabutan 7115 ok
+2026-12-12T14:20:55Z yahoo 7115 pages=2 rows=38 ok=True
+2026-12-12T14:21:00Z kabutan 2130 ok
+2026-12-12T14:21:08Z yahoo 2130 pages=2 rows=38 ok=True
+2026-12-12T14:21:12Z kabutan 7505 ok
+2026-12-12T14:21:21Z yahoo 7505 pages=2 rows=38 ok=True
+2026-12-12T14:21:25Z kabutan 7711 ok
+2026-12-12T14:21:33Z yahoo 7711 pages=2 rows=38 ok=True
+2026-12-12T14:21:37Z kabutan 5981 ok
+2026-12-12T14:21:46Z yahoo 5981 pages=2 rows=38 ok=True
+2026-12-12T14:21:50Z kabutan 7242 ok
+2026-12-12T14:21:58Z yahoo 7242 pages=2 rows=38 ok=True
+2026-12-12T14:22:02Z kabutan 7277 ok
+2026-12-12T14:22:10Z yahoo 7277 pages=2 rows=38 ok=True
+2026-12-12T14:22:14Z kabutan 7095 ok
+2026-12-12T14:22:24Z yahoo 7095 pages=2 rows=38 ok=True
+2026-12-12T14:22:28Z kabutan 7278 ok
+2026-12-12T14:22:38Z yahoo 7278 pages=2 rows=38 ok=True
+2026-12-12T14:22:42Z kabutan 215A ok
+2026-12-12T14:22:50Z yahoo 215A pages=2 rows=30 ok=True
+2026-12-12T14:22:54Z kabutan 3900 ok
+2026-12-12T14:23:02Z yahoo 3900 pages=2 rows=38 ok=True
+2026-12-12T14:23:06Z kabutan 7702 ok
+2026-12-12T14:23:15Z yahoo 7702 pages=2 rows=38 ok=True
+2026-12-12T14:23:19Z kabutan 3099 ok
+2026-12-12T14:23:27Z yahoo 3099 pages=2 rows=38 ok=True
+2026-12-12T14:23:31Z kabutan 6228 ok
+2026-12-12T14:23:39Z yahoo 6228 pages=2 rows=38 ok=True
+2026-12-12T14:23:44Z kabutan 3042 ok
+2026-12-12T14:23:53Z yahoo 3042 pages=2 rows=38 ok=True
+2026-12-12T14:23:57Z kabutan 1898 ok
+2026-12-12T14:24:05Z yahoo 1898 pages=2 rows=38 ok=True
+2026-12-12T14:24:09Z kabutan 7562 ok
+2026-12-12T14:24:18Z yahoo 7562 pages=2 rows=38 ok=True
+2026-12-12T14:24:22Z kabutan 9068 ok
+2026-12-12T14:24:30Z yahoo 9068 pages=2 rows=38 ok=True
+2026-12-12T14:24:34Z kabutan 6737 ok
+2026-12-12T14:24:42Z yahoo 6737 pages=2 rows=38 ok=True
+2026-12-12T14:24:46Z kabutan 6867 ok
+2026-12-12T14:24:55Z yahoo 6867 pages=2 rows=38 ok=True
+2026-12-12T14:24:59Z kabutan 4371 ok
+2026-12-12T14:25:08Z yahoo 4371 pages=2 rows=38 ok=True
+2026-12-12T14:25:13Z kabutan 1762 ok
+2026-12-12T14:25:22Z yahoo 1762 pages=2 rows=38 ok=True
+2026-12-12T14:25:26Z kabutan 5446 ok
+2026-12-12T14:25:34Z yahoo 5446 pages=2 rows=38 ok=True
+2026-12-12T14:25:38Z kabutan 5332 ok
+2026-12-12T14:25:46Z yahoo 5332 pages=2 rows=38 ok=True
+2026-12-12T14:25:51Z kabutan 1969 ok
+2026-12-12T14:26:00Z yahoo 1969 pages=2 rows=38 ok=True
+2026-12-12T14:26:04Z kabutan 1980 ok
+2026-12-12T14:26:12Z yahoo 1980 pages=2 rows=38 ok=True
+2026-12-12T14:26:16Z kabutan 6517 ok
+2026-12-12T14:26:25Z yahoo 6517 pages=2 rows=38 ok=True
+2026-12-12T14:26:29Z kabutan 4023 ok
+2026-12-12T14:26:38Z yahoo 4023 pages=2 rows=38 ok=True
+2026-12-12T14:26:42Z kabutan 9478 ok
+2026-12-12T14:26:50Z yahoo 9478 pages=2 rows=38 ok=True
+2026-12-12T14:26:55Z kabutan 8014 ok
+2026-12-12T14:27:03Z yahoo 8014 pages=2 rows=38 ok=True
+2026-12-12T14:27:07Z kabutan 9007 ok
+2026-12-12T14:27:16Z yahoo 9007 pages=2 rows=38 ok=True
+2026-12-12T14:27:20Z kabutan 9511 ok
+2026-12-12T14:27:28Z yahoo 9511 pages=2 rows=38 ok=True
+2026-12-12T14:27:32Z kabutan 4433 ok
+2026-12-12T14:27:40Z yahoo 4433 pages=2 rows=38 ok=True
+2026-12-12T14:27:45Z kabutan 6844 ok
+2026-12-12T14:27:53Z yahoo 6844 pages=2 rows=38 ok=True
+2026-12-12T14:27:57Z kabutan 5076 ok
+2026-12-12T14:28:06Z yahoo 5076 pages=2 rows=38 ok=True
+2026-12-12T14:28:10Z kabutan 5380 ok
+2026-12-12T14:28:18Z yahoo 5380 pages=2 rows=38 ok=True
+2026-12-12T14:28:22Z kabutan 5105 ok
+2026-12-12T14:28:31Z yahoo 5105 pages=2 rows=38 ok=True
+2026-12-12T14:28:35Z kabutan 3223 ok
+2026-12-12T14:28:44Z yahoo 3223 pages=2 rows=38 ok=True
+2026-12-12T14:28:48Z kabutan 9037 ok
+2026-12-12T14:28:56Z yahoo 9037 pages=2 rows=38 ok=True
+2026-12-12T14:29:00Z kabutan 2997 ok
+2026-12-12T14:29:08Z yahoo 2997 pages=2 rows=38 ok=True
+2026-12-12T14:29:12Z kabutan 3490 ok
+2026-12-12T14:29:20Z yahoo 3490 pages=2 rows=38 ok=True
+2026-12-12T14:29:24Z kabutan 4218 ok
+2026-12-12T14:29:32Z yahoo 4218 pages=2 rows=38 ok=True
+2026-12-12T14:29:36Z kabutan 1813 ok
+2026-12-12T14:29:45Z yahoo 1813 pages=2 rows=38 ok=True
+2026-12-12T14:29:49Z kabutan 6185 ok
+2026-12-12T14:29:57Z yahoo 6185 pages=2 rows=38 ok=True
+2026-12-12T14:30:02Z kabutan 7997 ok
+2026-12-12T14:30:10Z yahoo 7997 pages=2 rows=38 ok=True
+2026-12-12T14:30:14Z kabutan 3386 ok
+2026-12-12T14:30:22Z yahoo 3386 pages=2 rows=38 ok=True
+2026-12-12T14:30:26Z kabutan 7378 ok
+2026-12-12T14:30:34Z yahoo 7378 pages=2 rows=38 ok=True
+2026-12-12T14:30:38Z kabutan 3172 ok
+2026-12-12T14:30:47Z yahoo 3172 pages=2 rows=38 ok=True
+2026-12-12T14:30:50Z kabutan 7544 ok
+2026-12-12T14:30:59Z yahoo 7544 pages=2 rows=38 ok=True
+2026-12-12T14:31:03Z kabutan 2674 ok
+2026-12-12T14:31:11Z yahoo 2674 pages=2 rows=38 ok=True
+2026-12-12T14:31:16Z kabutan 9166 ok
+2026-12-12T14:31:26Z yahoo 9166 pages=2 rows=38 ok=True
+2026-12-12T14:31:30Z kabutan 7698 ok
+2026-12-12T14:31:38Z yahoo 7698 pages=2 rows=38 ok=True
+2026-12-12T14:31:42Z kabutan 3040 ok
+2026-12-12T14:31:51Z yahoo 3040 pages=2 rows=38 ok=True
+2026-12-12T14:31:56Z kabutan 6094 ok
+2026-12-12T14:32:04Z yahoo 6094 pages=2 rows=38 ok=True
+2026-12-12T14:32:09Z kabutan 8242 ok
+2026-12-12T14:32:17Z yahoo 8242 pages=2 rows=38 ok=True
+2026-12-12T14:32:22Z kabutan 3865 ok
+2026-12-12T14:32:30Z yahoo 3865 pages=2 rows=38 ok=True
+2026-12-12T14:32:35Z kabutan 8163 ok
+2026-12-12T14:32:43Z yahoo 8163 pages=2 rows=38 ok=True
+2026-12-12T14:32:48Z kabutan 245A ok
+2026-12-12T14:32:56Z yahoo 245A pages=2 rows=28 ok=True
+2026-12-12T14:33:00Z kabutan 2778 ok
+2026-12-12T14:33:08Z yahoo 2778 pages=2 rows=38 ok=True
+2026-12-12T14:33:12Z kabutan 1418 ok
+2026-12-12T14:33:21Z yahoo 1418 pages=2 rows=38 ok=True
+2026-12-12T14:33:25Z kabutan 6757 ok
+2026-12-12T14:33:33Z yahoo 6757 pages=2 rows=38 ok=True
+2026-12-12T14:33:38Z kabutan 2120 ok
+2026-12-12T14:33:46Z yahoo 2120 pages=2 rows=38 ok=True
+2026-12-12T14:33:50Z kabutan 4438 ok
+2026-12-12T14:33:59Z yahoo 4438 pages=2 rows=38 ok=True
+2026-12-12T14:34:03Z kabutan 7747 ok
+2026-12-12T14:34:11Z yahoo 7747 pages=2 rows=38 ok=True
+2026-12-12T14:34:15Z kabutan 4174 ok
+2026-12-12T14:34:24Z yahoo 4174 pages=2 rows=38 ok=True
+2026-12-12T14:34:28Z kabutan 7140 ok
+2026-12-12T14:34:36Z yahoo 7140 pages=2 rows=38 ok=True
+2026-12-12T14:34:40Z kabutan 6918 ok
+2026-12-12T14:34:49Z yahoo 6918 pages=2 rows=38 ok=True
+2026-12-12T14:34:52Z kabutan 3134 ok
+2026-12-12T14:35:01Z yahoo 3134 pages=2 rows=38 ok=True
+2026-12-12T14:35:05Z kabutan 1939 ok
+2026-12-12T14:35:13Z yahoo 1939 pages=2 rows=38 ok=True
+2026-12-12T14:35:17Z kabutan 299A ok
+2026-12-12T14:35:25Z yahoo 299A pages=2 rows=25 ok=True
+2026-12-12T14:35:29Z kabutan 5199 ok
+2026-12-12T14:35:37Z yahoo 5199 pages=2 rows=38 ok=True
+2026-12-12T14:35:42Z kabutan 4094 ok
+2026-12-12T14:35:50Z yahoo 4094 pages=2 rows=38 ok=True
+2026-12-12T14:35:54Z kabutan 3645 ok
+2026-12-12T14:36:03Z yahoo 3645 pages=2 rows=38 ok=True
+2026-12-12T14:36:07Z kabutan 1952 ok
+2026-12-12T14:36:15Z yahoo 1952 pages=2 rows=38 ok=True
+2026-12-12T14:36:19Z kabutan 5255 ok
+2026-12-12T14:36:28Z yahoo 5255 pages=2 rows=38 ok=True
+2026-12-12T14:36:32Z kabutan 5576 ok
+2026-12-12T14:36:40Z yahoo 5576 pages=2 rows=38 ok=True
+2026-12-12T14:36:44Z kabutan 5110 ok
+2026-12-12T14:36:53Z yahoo 5110 pages=2 rows=38 ok=True
+2026-12-12T14:36:57Z kabutan 3050 ok
+2026-12-12T14:37:05Z yahoo 3050 pages=2 rows=38 ok=True
+2026-12-12T14:37:10Z kabutan 7815 ok
+2026-12-12T14:37:19Z yahoo 7815 pages=2 rows=38 ok=True
+2026-12-12T14:37:23Z kabutan 7201 ok
+2026-12-12T14:37:31Z yahoo 7201 pages=2 rows=38 ok=True
+2026-12-12T14:37:35Z kabutan 9560 ok
+2026-12-12T14:37:43Z yahoo 9560 pages=2 rows=38 ok=True
+2026-12-12T14:37:48Z kabutan 9513 ok
+2026-12-12T14:37:56Z yahoo 9513 pages=2 rows=38 ok=True
+2026-12-12T14:38:00Z kabutan 3916 ok
+2026-12-12T14:38:09Z yahoo 3916 pages=2 rows=38 ok=True
+2026-12-12T14:38:13Z kabutan 6549 ok
+2026-12-12T14:38:22Z yahoo 6549 pages=2 rows=38 ok=True
+2026-12-12T14:38:27Z kabutan 3222 ok
+2026-12-12T14:38:35Z yahoo 3222 pages=2 rows=38 ok=True
+2026-12-12T14:38:40Z kabutan 6467 ok
+2026-12-12T14:38:48Z yahoo 6467 pages=2 rows=38 ok=True
+2026-12-12T14:38:52Z kabutan 7864 ok
+2026-12-12T14:39:01Z yahoo 7864 pages=2 rows=38 ok=True
+2026-12-12T14:39:05Z kabutan 9799 ok
+2026-12-12T14:39:13Z yahoo 9799 pages=2 rows=38 ok=True
+2026-12-12T14:39:17Z kabutan 1885 ok
+2026-12-12T14:39:25Z yahoo 1885 pages=2 rows=38 ok=True
+2026-12-12T14:39:30Z kabutan 211A ok
+2026-12-12T14:39:38Z yahoo 211A pages=2 rows=30 ok=True
+2026-12-12T14:39:43Z kabutan 5941 ok
+2026-12-12T14:39:51Z yahoo 5941 pages=2 rows=38 ok=True
+2026-12-12T14:39:56Z kabutan 8152 ok
+2026-12-12T14:40:04Z yahoo 8152 pages=2 rows=38 ok=True
+2026-12-12T14:40:08Z kabutan 6176 ok
+2026-12-12T14:40:16Z yahoo 6176 pages=2 rows=38 ok=True
+2026-12-12T14:40:21Z kabutan 3697 ok
+2026-12-12T14:40:30Z yahoo 3697 pages=2 rows=38 ok=True
+2026-12-12T14:40:34Z kabutan 6430 ok
+2026-12-12T14:40:43Z yahoo 6430 pages=2 rows=38 ok=True
+2026-12-12T14:40:47Z kabutan 4579 ok
+2026-12-12T14:40:55Z yahoo 4579 pages=2 rows=38 ok=True
+2026-12-12T14:40:59Z kabutan 4288 ok
+2026-12-12T14:41:08Z yahoo 4288 pages=2 rows=38 ok=True
+2026-12-12T14:41:12Z kabutan 2874 ok
+2026-12-12T14:41:20Z yahoo 2874 pages=2 rows=38 ok=True
+2026-12-12T14:41:24Z kabutan 4564 ok
+2026-12-12T14:41:33Z yahoo 4564 pages=2 rows=38 ok=True
+2026-12-12T14:41:37Z kabutan 4771 ok
+2026-12-12T14:41:46Z yahoo 4771 pages=2 rows=38 ok=True
+2026-12-12T14:41:50Z kabutan 5582 ok
+2026-12-12T14:41:58Z yahoo 5582 pages=2 rows=38 ok=True
+2026-12-12T14:42:02Z kabutan 4584 ok
+2026-12-12T14:42:10Z yahoo 4584 pages=2 rows=38 ok=True
+2026-12-12T14:42:14Z kabutan 9853 ok
+2026-12-12T14:42:22Z yahoo 9853 pages=2 rows=38 ok=True
+2026-12-12T14:42:26Z kabutan 6625 ok
+2026-12-12T14:42:35Z yahoo 6625 pages=2 rows=38 ok=True
+2026-12-12T14:42:39Z kabutan 4968 ok
+2026-12-12T14:42:47Z yahoo 4968 pages=2 rows=38 ok=True
+2026-12-12T14:42:51Z kabutan 3454 ok
+2026-12-12T14:43:00Z yahoo 3454 pages=2 rows=38 ok=True
+2026-12-12T14:43:04Z kabutan 2359 ok
+2026-12-12T14:43:12Z yahoo 2359 pages=2 rows=38 ok=True
+2026-12-12T14:43:17Z kabutan 2795 ok
+2026-12-12T14:43:25Z yahoo 2795 pages=2 rows=38 ok=True
+2026-12-12T14:43:29Z kabutan 7208 ok
+2026-12-12T14:43:37Z yahoo 7208 pages=2 rows=38 ok=True
+2026-12-12T14:43:42Z kabutan 3622 ok
+2026-12-12T14:43:50Z yahoo 3622 pages=2 rows=38 ok=True
+2026-12-12T14:43:54Z kabutan 8267 ok
+2026-12-12T14:44:03Z yahoo 8267 pages=2 rows=38 ok=True
+2026-12-12T14:44:07Z kabutan 4307 ok
+2026-12-12T14:44:15Z yahoo 4307 pages=2 rows=38 ok=True
+2026-12-12T14:44:19Z kabutan 3183 ok
+2026-12-12T14:44:28Z yahoo 3183 pages=2 rows=38 ok=True
+2026-12-12T14:44:32Z kabutan 7885 ok
+2026-12-12T14:44:41Z yahoo 7885 pages=2 rows=38 ok=True
+2026-12-12T14:44:45Z kabutan 6832 ok
+2026-12-12T14:44:54Z yahoo 6832 pages=2 rows=38 ok=True
+2026-12-12T14:44:59Z kabutan 9441 ok
+2026-12-12T14:45:07Z yahoo 9441 pages=2 rows=38 ok=True
+2026-12-12T14:45:11Z kabutan 4262 ok
+2026-12-12T14:45:19Z yahoo 4262 pages=2 rows=38 ok=True
+2026-12-12T14:45:23Z kabutan 9563 ok
+2026-12-12T14:45:32Z yahoo 9563 pages=2 rows=38 ok=True
+2026-12-12T14:45:36Z kabutan 5393 ok
+2026-12-12T14:45:44Z yahoo 5393 pages=2 rows=38 ok=True
+2026-12-12T14:45:48Z kabutan 7309 ok
+2026-12-12T14:45:56Z yahoo 7309 pages=2 rows=38 ok=True
+2026-12-12T14:46:01Z kabutan 6436 ok
+2026-12-12T14:46:09Z yahoo 6436 pages=2 rows=38 ok=True
+2026-12-12T14:46:14Z kabutan 4559 ok
+2026-12-12T14:46:22Z yahoo 4559 pages=2 rows=38 ok=True
+2026-12-12T14:46:26Z kabutan 6086 ok
+2026-12-12T14:46:35Z yahoo 6086 pages=2 rows=38 ok=True
+2026-12-12T14:46:39Z kabutan 8107 ok
+2026-12-12T14:46:47Z yahoo 8107 pages=2 rows=38 ok=True
+2026-12-12T14:46:51Z kabutan 5959 ok
+2026-12-12T14:46:59Z yahoo 5959 pages=2 rows=38 ok=True
+2026-12-12T14:47:04Z kabutan 3580 ok
+2026-12-12T14:47:12Z yahoo 3580 pages=2 rows=38 ok=True
+2026-12-12T14:47:16Z kabutan 1514 ok
+2026-12-12T14:47:24Z yahoo 1514 pages=2 rows=38 ok=True
+2026-12-12T14:47:28Z kabutan 7774 ok
+2026-12-12T14:47:37Z yahoo 7774 pages=2 rows=38 ok=True
+2026-12-12T14:47:41Z kabutan 7072 ok
+2026-12-12T14:47:49Z yahoo 7072 pages=2 rows=38 ok=True
+2026-12-12T14:47:53Z kabutan 6305 ok
+2026-12-12T14:48:01Z yahoo 6305 pages=2 rows=38 ok=True
+2026-12-12T14:48:05Z kabutan 1814 ok
+2026-12-12T14:48:14Z yahoo 1814 pages=2 rows=38 ok=True
+2026-12-12T14:48:19Z kabutan 8059 ok
+2026-12-12T14:48:27Z yahoo 8059 pages=2 rows=38 ok=True
+2026-12-12T14:48:32Z kabutan 5885 ok
+2026-12-12T14:48:40Z yahoo 5885 pages=2 rows=38 ok=True
+2026-12-12T14:48:44Z kabutan 5194 ok
+2026-12-12T14:48:53Z yahoo 5194 pages=2 rows=38 ok=True
+2026-12-12T14:48:56Z kabutan 3133 ok
+2026-12-12T14:49:05Z yahoo 3133 pages=2 rows=38 ok=True
+2026-12-12T14:49:09Z kabutan 6855 ok
+2026-12-12T14:49:18Z yahoo 6855 pages=2 rows=38 ok=True
+2026-12-12T14:49:22Z kabutan 6522 ok
+2026-12-12T14:49:31Z yahoo 6522 pages=2 rows=38 ok=True
+2026-12-12T14:49:35Z kabutan 6309 ok
+2026-12-12T14:49:43Z yahoo 6309 pages=2 rows=38 ok=True
+2026-12-12T14:49:47Z kabutan 4275 ok
+2026-12-12T14:49:56Z yahoo 4275 pages=2 rows=38 ok=True
+2026-12-12T14:50:00Z kabutan 2811 ok
+2026-12-12T14:50:09Z yahoo 2811 pages=2 rows=38 ok=True
+2026-12-12T14:50:13Z kabutan 3168 ok
+2026-12-12T14:50:21Z yahoo 3168 pages=2 rows=38 ok=True
+2026-12-12T14:50:25Z kabutan 428A ok
+2026-12-12T14:50:29Z yahoo 428A pages=1 rows=15 ok=True
+2026-12-12T14:50:34Z kabutan 6294 ok
+2026-12-12T14:50:43Z yahoo 6294 pages=2 rows=38 ok=True
+2026-12-12T14:50:47Z kabutan 6146 ok
+2026-12-12T14:50:55Z yahoo 6146 pages=2 rows=38 ok=True
+2026-12-12T14:50:59Z kabutan 9438 ok
+2026-12-12T14:51:08Z yahoo 9438 pages=2 rows=38 ok=True
+2026-12-12T14:51:13Z kabutan 3675 ok
+2026-12-12T14:51:22Z yahoo 3675 pages=2 rows=38 ok=True
+2026-12-12T14:51:26Z kabutan 2908 ok
+2026-12-12T14:51:34Z yahoo 2908 pages=2 rows=38 ok=True
+2026-12-12T14:51:38Z kabutan 7539 ok
+2026-12-12T14:51:47Z yahoo 7539 pages=2 rows=38 ok=True
+2026-12-12T14:51:52Z kabutan 1965 ok
+2026-12-12T14:52:01Z yahoo 1965 pages=2 rows=38 ok=True
+2026-12-12T14:52:05Z kabutan 8050 ok
+2026-12-12T14:52:13Z yahoo 8050 pages=2 rows=38 ok=True
+2026-12-12T14:52:17Z kabutan 9793 ok
+2026-12-12T14:52:26Z yahoo 9793 pages=2 rows=38 ok=True
+2026-12-12T14:52:30Z kabutan 4819 ok
+2026-12-12T14:52:39Z yahoo 4819 pages=2 rows=38 ok=True
+2026-12-12T14:52:43Z kabutan 6235 ok
+2026-12-12T14:52:52Z yahoo 6235 pages=2 rows=38 ok=True
+2026-12-12T14:52:56Z kabutan 2375 ok
+2026-12-12T14:53:04Z yahoo 2375 pages=2 rows=38 ok=True
+2026-12-12T14:53:08Z kabutan 4829 ok
+2026-12-12T14:53:17Z yahoo 4829 pages=2 rows=38 ok=True
+2026-12-12T14:53:21Z kabutan 9832 ok
+2026-12-12T14:53:30Z yahoo 9832 pages=2 rows=38 ok=True
+2026-12-12T14:53:34Z kabutan 2229 ok
+2026-12-12T14:53:42Z yahoo 2229 pages=2 rows=38 ok=True
+2026-12-12T14:53:46Z kabutan 9237 ok
+2026-12-12T14:53:55Z yahoo 9237 pages=2 rows=38 ok=True
+2026-12-12T14:53:59Z kabutan 1407 ok
+2026-12-12T14:54:07Z yahoo 1407 pages=2 rows=38 ok=True
+2026-12-12T14:54:11Z kabutan 9025 ok
+2026-12-12T14:54:20Z yahoo 9025 pages=2 rows=38 ok=True
+2026-12-12T14:54:24Z kabutan 4379 ok
+2026-12-12T14:54:32Z yahoo 4379 pages=2 rows=38 ok=True
+2026-12-12T14:54:36Z kabutan 1301 ok
+2026-12-12T14:54:44Z yahoo 1301 pages=2 rows=38 ok=True
+2026-12-12T14:54:48Z kabutan 8070 ok
+2026-12-12T14:54:57Z yahoo 8070 pages=2 rows=38 ok=True
+2026-12-12T14:55:01Z kabutan 476A ok
+2026-12-12T14:55:05Z yahoo 476A pages=1 rows=13 ok=True
+2026-12-12T14:55:09Z kabutan 6629 ok
+2026-12-12T14:55:18Z yahoo 6629 pages=2 rows=38 ok=True
+2026-12-12T14:55:21Z kabutan 3538 ok
+2026-12-12T14:55:30Z yahoo 3538 pages=2 rows=38 ok=True
+2026-12-12T14:55:34Z kabutan 2330 ok
+2026-12-12T14:55:42Z yahoo 2330 pages=2 rows=38 ok=True
+2026-12-12T14:55:46Z kabutan 7800 ok
+2026-12-12T14:55:55Z yahoo 7800 pages=2 rows=38 ok=True
+2026-12-12T14:55:59Z kabutan 5905 ok
+2026-12-12T14:56:07Z yahoo 5905 pages=2 rows=38 ok=True
+2026-12-12T14:56:12Z kabutan 6336 ok
+2026-12-12T14:56:20Z yahoo 6336 pages=2 rows=38 ok=True
+2026-12-12T14:56:25Z kabutan 6376 ok
+2026-12-12T14:56:34Z yahoo 6376 pages=2 rows=38 ok=True
+2026-12-12T14:56:38Z kabutan 1764 ok
+2026-12-12T14:56:46Z yahoo 1764 pages=2 rows=38 ok=True
+2026-12-12T14:56:50Z kabutan 3979 ok
+2026-12-12T14:56:58Z yahoo 3979 pages=2 rows=38 ok=True
+2026-12-12T14:57:02Z kabutan 2831 ok
+2026-12-12T14:57:10Z yahoo 2831 pages=2 rows=38 ok=True
+2026-12-12T14:57:14Z kabutan 2815 ok
+2026-12-12T14:57:23Z yahoo 2815 pages=2 rows=38 ok=True
+2026-12-12T14:57:27Z kabutan 9602 ok
+2026-12-12T14:57:36Z yahoo 9602 pages=2 rows=38 ok=True
+2026-12-12T14:57:40Z kabutan 9450 ok
+2026-12-12T14:57:48Z yahoo 9450 pages=2 rows=38 ok=True
+2026-12-12T14:57:53Z kabutan 4051 ok
+2026-12-12T14:58:02Z yahoo 4051 pages=2 rows=38 ok=True
+2026-12-12T14:58:06Z kabutan 206A ok
+2026-12-12T14:58:14Z yahoo 206A pages=2 rows=30 ok=True
+2026-12-12T14:58:19Z kabutan 3193 ok
+2026-12-12T14:58:28Z yahoo 3193 pages=2 rows=38 ok=True
+2026-12-12T14:58:32Z kabutan 5590 ok
+2026-12-12T14:58:41Z yahoo 5590 pages=2 rows=38 ok=True
+2026-12-12T14:58:45Z kabutan 4709 ok
+2026-12-12T14:58:54Z yahoo 4709 pages=2 rows=38 ok=True
+2026-12-12T14:58:57Z kabutan 3491 ok
+2026-12-12T14:59:06Z yahoo 3491 pages=2 rows=38 ok=True
+2026-12-12T14:59:10Z kabutan 3892 ok
+2026-12-12T14:59:19Z yahoo 3892 pages=2 rows=38 ok=True
+2026-12-12T14:59:23Z kabutan 4028 ok
+2026-12-12T14:59:31Z yahoo 4028 pages=2 rows=38 ok=True
+2026-12-12T14:59:35Z kabutan 3912 ok
+2026-12-12T14:59:44Z yahoo 3912 pages=2 rows=38 ok=True
+2026-12-12T14:59:48Z kabutan 9303 ok
+2026-12-12T14:59:57Z yahoo 9303 pages=2 rows=38 ok=True
+2026-12-12T15:00:01Z kabutan 6955 ok
+2026-12-12T15:00:10Z yahoo 6955 pages=2 rows=38 ok=True
+2026-12-12T15:00:14Z kabutan 8179 ok
+2026-12-12T15:00:23Z yahoo 8179 pages=2 rows=38 ok=True
+2026-12-12T15:00:27Z kabutan 5134 ok
+2026-12-12T15:00:35Z yahoo 5134 pages=2 rows=38 ok=True
+2026-12-12T15:00:39Z kabutan 338A ok
+2026-12-12T15:00:48Z yahoo 338A pages=2 rows=22 ok=True
+2026-12-12T15:00:52Z kabutan 3691 ok
+2026-12-12T15:01:00Z yahoo 3691 pages=2 rows=38 ok=True
+2026-12-12T15:01:04Z kabutan 5216 ok
+2026-12-12T15:01:13Z yahoo 5216 pages=2 rows=38 ok=True
+2026-12-12T15:01:17Z kabutan 6836 ok
+2026-12-12T15:01:25Z yahoo 6836 pages=2 rows=38 ok=True
+2026-12-12T15:01:30Z kabutan 2003 ok
+2026-12-12T15:01:38Z yahoo 2003 pages=2 rows=38 ok=True
+2026-12-12T15:01:42Z kabutan 9517 ok
+2026-12-12T15:01:51Z yahoo 9517 pages=2 rows=38 ok=True
+2026-12-12T15:01:55Z kabutan 5973 ok
+2026-12-12T15:02:03Z yahoo 5973 pages=2 rows=38 ok=True
+2026-12-12T15:02:07Z kabutan 6161 ok
+2026-12-12T15:02:15Z yahoo 6161 pages=2 rows=38 ok=True
+2026-12-12T15:02:19Z kabutan 9533 ok
+2026-12-12T15:02:28Z yahoo 9533 pages=2 rows=38 ok=True
+2026-12-12T15:02:31Z kabutan 3477 ok
+2026-12-12T15:02:40Z yahoo 3477 pages=2 rows=38 ok=True
+2026-12-12T15:02:44Z kabutan 7678 ok
+2026-12-12T15:02:52Z yahoo 7678 pages=2 rows=38 ok=True
+2026-12-12T15:02:57Z kabutan 5283 ok
+2026-12-12T15:03:06Z yahoo 5283 pages=2 rows=38 ok=True
+2026-12-12T15:03:10Z kabutan 5367 ok
+2026-12-12T15:03:18Z yahoo 5367 pages=2 rows=38 ok=True
+2026-12-12T15:03:23Z kabutan 9401 ok
+2026-12-12T15:03:31Z yahoo 9401 pages=2 rows=38 ok=True
+2026-12-12T15:03:35Z kabutan 1786 ok
+2026-12-12T15:03:43Z yahoo 1786 pages=2 rows=38 ok=True
+2026-12-12T15:03:48Z kabutan 9003 ok
+2026-12-12T15:03:56Z yahoo 9003 pages=2 rows=38 ok=True
+2026-12-12T15:04:01Z kabutan 7593 ok
+2026-12-12T15:04:10Z yahoo 7593 pages=2 rows=38 ok=True
+2026-12-12T15:04:15Z kabutan 5440 ok
+2026-12-12T15:04:23Z yahoo 5440 pages=2 rows=38 ok=True
+2026-12-12T15:04:27Z kabutan 1828 ok
+2026-12-12T15:04:35Z yahoo 1828 pages=2 rows=38 ok=True
+2026-12-12T15:04:39Z kabutan 7917 ok
+2026-12-12T15:04:48Z yahoo 7917 pages=2 rows=38 ok=True
+2026-12-12T15:04:52Z kabutan 4380 ok
+2026-12-12T15:05:01Z yahoo 4380 pages=2 rows=38 ok=True
+2026-12-12T15:05:05Z kabutan 5074 ok
+2026-12-12T15:05:13Z yahoo 5074 pages=2 rows=38 ok=True
+2026-12-12T15:05:17Z kabutan 5658 ok
+2026-12-12T15:05:25Z yahoo 5658 pages=2 rows=38 ok=True
+2026-12-12T15:05:30Z kabutan 9960 ok
+2026-12-12T15:05:38Z yahoo 9960 pages=2 rows=38 ok=True
+2026-12-12T15:05:42Z kabutan 186A ok
+2026-12-12T15:05:51Z yahoo 186A pages=2 rows=31 ok=True
+2026-12-12T15:05:55Z kabutan 244A ok
+2026-12-12T15:06:03Z yahoo 244A pages=2 rows=28 ok=True
+2026-12-12T15:06:07Z kabutan 6498 ok
+2026-12-12T15:06:16Z yahoo 6498 pages=2 rows=38 ok=True
+2026-12-12T15:06:21Z kabutan 6193 ok
+2026-12-12T15:06:29Z yahoo 6193 pages=2 rows=38 ok=True
+2026-12-12T15:06:33Z kabutan 2531 ok
+2026-12-12T15:06:41Z yahoo 2531 pages=2 rows=38 ok=True
+2026-12-12T15:06:45Z kabutan 4694 ok
+2026-12-12T15:06:54Z yahoo 4694 pages=2 rows=38 ok=True
+2026-12-12T15:06:58Z kabutan 2702 ok
+2026-12-12T15:07:06Z yahoo 2702 pages=2 rows=38 ok=True
+2026-12-12T15:07:11Z kabutan 3674 ok
+2026-12-12T15:07:19Z yahoo 3674 pages=2 rows=38 ok=True
+2026-12-12T15:07:23Z kabutan 7305 ok
+2026-12-12T15:07:32Z yahoo 7305 pages=2 rows=38 ok=True
+2026-12-12T15:07:36Z kabutan 7361 ok
+2026-12-12T15:07:44Z yahoo 7361 pages=2 rows=38 ok=True
+2026-12-12T15:07:49Z kabutan 9601 ok
+2026-12-12T15:07:57Z yahoo 9601 pages=2 rows=38 ok=True
+2026-12-12T15:08:01Z kabutan 9274 ok
+2026-12-12T15:08:09Z yahoo 9274 pages=2 rows=38 ok=True
+2026-12-12T15:08:13Z kabutan 8804 ok
+2026-12-12T15:08:22Z yahoo 8804 pages=2 rows=38 ok=True
+2026-12-12T15:08:27Z kabutan 4784 ok
+2026-12-12T15:08:35Z yahoo 4784 pages=2 rows=38 ok=True
+2026-12-12T15:08:39Z kabutan 556A ok
+2026-12-12T15:08:43Z yahoo 556A pages=1 rows=9 ok=True
+2026-12-12T15:08:47Z kabutan 6626 ok
+2026-12-12T15:08:57Z yahoo 6626 pages=2 rows=38 ok=True
+2026-12-12T15:09:01Z kabutan 9904 ok
+2026-12-12T15:09:09Z yahoo 9904 pages=2 rows=38 ok=True
+2026-12-12T15:09:13Z kabutan 6042 ok
+2026-12-12T15:09:22Z yahoo 6042 pages=2 rows=38 ok=True
+2026-12-12T15:09:26Z kabutan 4107 ok
+2026-12-12T15:09:35Z yahoo 4107 pages=2 rows=38 ok=True
+2026-12-12T15:09:35Z 終了

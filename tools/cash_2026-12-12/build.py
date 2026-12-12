@@ -1,6 +1,6 @@
 """件(銘柄×評価月)を作る。定義は defs.py(先に固定)。
 使い方: python3 -I build.py > out/build_log.txt  → out/samples.json"""
-import os, sys, json, csv, glob
+import os, sys, json, csv, glob, re
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(HERE, "out")
 sys.path.insert(0, HERE)
 from defs import *
@@ -33,7 +33,7 @@ for c in codes:
     if ind in EXCLUDE_IND: info[c] = "対象外(金融)"; continue
     Y = load_y(c)
     if not Y: info[c] = "株価なし(Yahoo未取得・失敗)"; continue
-    bs = {b["fy"]: b for b in K["bs"] if b.get("bps") and b.get("eq") and b.get("ann")}
+    bs = {b["fy"]: b for b in K["bs"] if b.get("bps") and b.get("eq") and re.fullmatch(r"\d\d/\d\d/\d\d", b.get("ann") or "")}  # 追記2: 発表日が「－」(上場前の期)は使わない
     cf = {x["fy"]: x for x in K["cf"] if x.get("cash") is not None}
     pl = {x["fy"]: x for x in K["pl"]}
     fys = sorted(f for f in bs if f in cf)
