@@ -127,3 +127,66 @@
 /home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
 2026-12-13T15:07:49Z news 6498_n3_20260200 ok 短信 20260212/140120260209552871 2025年12月期 決算短信〔日本基準〕（連結）
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:07:53Z news 6193_n3_20250500 ok 短信 20250513/140120250513546205 2025年３月期 決算短信〔日本基準〕（連結）
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:07:57Z news 6193_n3_20260500 ok 短信 20260513/140120260513528482 2026年３月期 決算短信〔日本基準〕（連結）
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:08:01Z news 2531_n3_20250500 ok 短信 20250513/140120250512543277 2025年３月期 決算短信〔日本基準〕（連結）
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:08:05Z news 2531_n3_20260500 ok 短信 20260513/140120260513527782 2026年３月期 決算短信〔日本基準〕（連結）
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:08:09Z news 4694_n3_20250500 ok 短信 20250509/140120250507531557 2025年３月期 決算短信〔日本基準〕(連結)
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:08:13Z news 4694_n3_20260500 ok 短信 20260513/140120260513527988 2026年３月期決算短信〔日本基準〕(連結)
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:08:16Z news 2702_n3_20250200 ok 短信 20250206/140120250205564095 2024年12月期　決算短信〔日本基準〕（連結）
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:08:20Z news 2702_n3_20260200 ok 短信 20260206/140120260205548971 2025年12月期　決算短信〔日本基準〕（連結）
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:08:24Z news 3674_n3_20251100 ok 短信 20251114/140120251114503298 2025年９月期　決算短信〔日本基準〕(連結)
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:08:28Z news 3674_n3_20261100 ok 短信 20261113/140120261113578585 2026年９月期　決算短信〔日本基準〕(連結)
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:08:32Z news 7305_n3_20250500 ok 短信 20250513/140120250425525066 2025年3月期　決算短信[日本基準]　（連結）
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:08:36Z news 7305_n3_20260500 ok 短信 20260513/140120260512526934 2026年3月期　決算短信[日本基準]　（連結）
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:08:39Z news 7361_n3_20251100 ok 短信 20251114/140120251114502629 2025年９月期 決算短信〔日本基準〕（連結）
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:08:43Z news 7361_n3_20261100 ok 短信 20261113/140120261112577452 2026年９月期 決算短信〔日本基準〕（連結）
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:08:47Z news 9601_n3_20250400 ok 短信 20250414/140120250411514346 2025年２月期　決算短信[日本基準]（連結）
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:08:55Z news 9601_n3_20260400 ok 短信 20260414/140120260413503144 2026年２月期　決算短信〔日本基準〕（連結）
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:08:58Z news 9274_n3_20250500 ok 短信 20250514/140120250513547855 2025年３月期　決算短信〔日本基準〕(連結)
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:09:02Z news 9274_n3_20260500 ok 短信 20260514/140120260514535401 2026年３月期　決算短信〔日本基準〕(連結)
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:09:06Z news 8804_n3_20250200 ok 短信 20250212/140120250210568720 2024年12月期 決算短信〔日本基準〕（連結）
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:09:10Z news 8804_n3_20260200 ok 短信 20260212/140120260210554860 2025年12月期 決算短信〔日本基準〕（連結）
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_news.py:12: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "news " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T15:09:14Z news 4784_n3_20250200 ok 短信 20250212/140120250210568914 2024年12月期決算短信〔日本基準〕(連結)
