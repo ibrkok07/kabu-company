@@ -382,3 +382,6 @@
 /home/user/kabu-company/tools/safety_2026-12-13/fetch_pdf.py:11: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "pdf " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
 2026-12-13T15:14:43Z pdf 4107 2026-02-05 ok size=378738
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_pdf.py:11: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "pdf " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T16:50:46Z pdf 終了
