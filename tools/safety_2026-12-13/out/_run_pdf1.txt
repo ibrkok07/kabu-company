@@ -172,3 +172,12 @@
 /home/user/kabu-company/tools/safety_2026-12-13/fetch_pdf.py:11: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "pdf " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
 2026-12-13T13:24:54Z pdf 4095 2025-05-13 ok size=689049
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_pdf.py:11: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "pdf " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T13:24:59Z pdf 4095 2026-05-14 ok size=707211
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_pdf.py:11: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "pdf " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T13:25:03Z pdf 4187 2025-01-09 ok size=625295
+/home/user/kabu-company/tools/safety_2026-12-13/fetch_pdf.py:11: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  s = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ ") + "pdf " + s; print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
+2026-12-13T13:25:08Z pdf 4187 2026-01-08 ok size=641440
