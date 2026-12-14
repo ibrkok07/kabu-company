@@ -32,13 +32,20 @@ def parse(date):
     text = "\n".join(lines)
     ver = VER_RE.search(text).group(1)
 
-    # 1章のランキング表(市場・区分を取る)
-    market, kubun = {}, {}
+    # 1章のランキング表(市場・区分・入口を取る)。列の位置は見出し行で決める
+    # (2026-12-14 から「入口」列が増えたため、固定の位置では区分がずれる)
+    market, kubun, iriguchi = {}, {}, {}
+    col = {"市場": 4, "区分": 10}
     for ln in lines:
         c = [x.strip() for x in ln.split("|")]
+        if len(c) > 2 and c[1] == "順位":
+            col = {name: i for i, name in enumerate(c) if name}
+            continue
         if len(c) > 11 and re.fullmatch(r"\d+", c[1] or "") and re.fullmatch(r"[0-9A-Z]{4}", c[2]):
-            market.setdefault(c[2], c[4])
-            kubun.setdefault(c[2], c[10])
+            market.setdefault(c[2], c[col["市場"]])
+            kubun.setdefault(c[2], c[col["区分"]])
+            if "入口" in col:
+                iriguchi.setdefault(c[2], c[col["入口"]])
 
     rows, cur, in_app = [], None, False
     for ln in lines:
@@ -53,7 +60,8 @@ def parse(date):
             cur = {
                 "採点日": date, "採点表の版": ver, "コード": m["code"], "銘柄名": m["name"].strip(),
                 "市場": market.get(m["code"], ""), "総合点": int(m["total"]), "ランク": m["rank"],
-                "区分": kubun.get(m["code"], ""), "F": int(m["F"]), "T": int(m["T"]),
+                "区分": kubun.get(m["code"], ""), "入口": iriguchi.get(m["code"], ""),
+                "F": int(m["F"]), "T": int(m["T"]),
                 "減点": int(m["gen"]), "保留数": int(m["hor"]),
             }
             rows.append(cur)
@@ -63,6 +71,9 @@ def parse(date):
             continue
         if cur is None:
             continue
+        mi = re.match(r"^- 入口[::]\s*([A-F](?:・[A-F])*)\s*$", ln)
+        if mi and not cur["入口"]:
+            cur["入口"] = mi.group(1)
         mc = CLOSE_RE.search(ln)
         if mc and "報告書の終値" not in cur:
             cur["報告書の終値"] = float(mc.group(2).replace(",", ""))

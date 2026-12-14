@@ -21,7 +21,7 @@ import parse_reports  # noqa: E402
 
 CSV_PATH = ROOT / "data" / "採点履歴.csv"
 ITEMS = parse_reports.ITEMS
-HEADER = (["採点日", "採点表の版", "コード", "銘柄名", "市場", "総合点", "ランク", "区分", "F", "T"] + ITEMS
+HEADER = (["採点日", "採点表の版", "コード", "銘柄名", "市場", "総合点", "ランク", "区分", "入口", "F", "T"] + ITEMS
           + ["減点", "保留数", "採点日終値", "5営業日後終値", "20営業日後終値", "60営業日後終値",
              "5日後騰落率%", "20日後騰落率%", "60日後騰落率%",
              "同期間TOPIX5日騰落率%", "同期間TOPIX20日騰落率%", "同期間TOPIX60日騰落率%",
@@ -122,6 +122,9 @@ def main(d_from="2026-12-05", d_to="9999-12-31"):
                     r[f"{n}営業日後終値"] = cn
                     if cn is not None and c0 is not None:
                         r[f"{n}日後騰落率%"] = pct(c0, cn)
+                    if cn is not None:
+                        notes.append(f"{n}営業日後終値({dn}):株探 kabutan.jp/stock/kabuka?code={code}"
+                                     f"(取得 {GOT[(code, dn)]})、TOPIXは1306 の同じ日の終値で代用")
                     t0, tn = px[TOPIX].get(d), px[TOPIX].get(dn)
                     if t0 and tn:
                         r[f"同期間TOPIX{n}日騰落率%"] = pct(t0, tn)
