@@ -12,7 +12,7 @@ ITEMS = ["①", "②", "③", "④", "⑤", "⑥", "⑦", "⑧", "⑨", "⑩", "
 
 HEAD_RE = re.compile(
     r"^### 付録\d+\.\s*(?P<name>.+?)[((](?P<code>[0-9A-Z]{4})[))]\s*総合(?P<total>\d+)点"
-    r"[((]F(?P<F>\d+)・T(?P<T>\d+)・減点(?P<gen>-?\d+)・保留(?P<hor>\d+)[))]\s*ランク(?P<rank>[A-D]\+?)"
+    r"[((]F(?P<F>\d+)・T(?P<T>\d+)・減点(?P<gen>[-−]?\d+)・保留(?P<hor>\d+)[))]\s*ランク(?P<rank>[A-D]\+?)"
 )
 VER_RE = re.compile(r"使用した採点表[::].*?版(v\d+)")
 CLOSE_RE = re.compile(r"株価の基準[::]\s*(\d{4}-\d{2}-\d{2})\s*終値\s*([\d,]+(?:\.\d+)?)円")
@@ -62,7 +62,7 @@ def parse(date):
                 "市場": market.get(m["code"], ""), "総合点": int(m["total"]), "ランク": m["rank"],
                 "区分": kubun.get(m["code"], ""), "入口": iriguchi.get(m["code"], ""),
                 "F": int(m["F"]), "T": int(m["T"]),
-                "減点": int(m["gen"]), "保留数": int(m["hor"]),
+                "減点": int(m["gen"].replace("−", "-")), "保留数": int(m["hor"]),
             }
             rows.append(cur)
             continue
