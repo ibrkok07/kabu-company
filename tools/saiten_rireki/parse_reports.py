@@ -12,7 +12,7 @@ ITEMS = ["①", "②", "③", "④", "⑤", "⑥", "⑦", "⑧", "⑨", "⑩", "
 
 HEAD_RE = re.compile(
     r"^### 付録\d+\.\s*(?P<name>.+?)[((](?P<code>[0-9A-Z]{4})[))]\s*総合(?P<total>\d+)点"
-    r"[((]F(?P<F>\d+)・T(?P<T>\d+)・減点(?P<gen>[-−]?\d+)・保留(?P<hor>\d+)[))]\s*ランク(?P<rank>[A-D]\+?)"
+    r"[((]F(?P<F>\d+)・T(?P<T>\d+)(?:・減点(?P<gen>[-−]?\d+)・保留(?P<hor>\d+))?[))]\s*(?:ランク(?P<rank>[A-D]\+?))?"
 )
 VER_RE = re.compile(r"使用した採点表[::].*?版(v\d+)")
 CLOSE_RE = re.compile(r"株価の基準[::]\s*(\d{4}-\d{2}-\d{2})\s*終値\s*([\d,]+(?:\.\d+)?)円")
@@ -34,7 +34,9 @@ def parse(date):
 
     # 1章のランキング表(市場・区分・入口を取る)。列の位置は見出し行で決める
     # (2026-12-14 から「入口」列が増えたため、固定の位置では区分がずれる)
-    market, kubun, iriguchi = {}, {}, {}
+    # 2026-12-18 から付録の見出しに減点・保留・ランクが無い形があるため、
+    # 保留数とランクは1章の表から、減点は付録の「| 減点 |」の行から取る
+    market, kubun, iriguchi, horyu, rank = {}, {}, {}, {}, {}
     col = {"市場": 4, "区分": 10}
     for ln in lines:
         c = [x.strip() for x in ln.split("|")]
@@ -46,6 +48,12 @@ def parse(date):
             kubun.setdefault(c[2], c[col["区分"]])
             if "入口" in col:
                 iriguchi.setdefault(c[2], c[col["入口"]])
+            if "保留数" in col and re.fullmatch(r"\d+", c[col["保留数"]]):
+                horyu.setdefault(c[2], int(c[col["保留数"]]))
+            if "総合" in col:
+                mr = re.search(r"[((]([A-D]\+?)[))]", c[col["総合"]])
+                if mr:
+                    rank.setdefault(c[2], mr.group(1))
 
     rows, cur, in_app = [], None, False
     for ln in lines:
@@ -59,10 +67,12 @@ def parse(date):
         if m:
             cur = {
                 "採点日": date, "採点表の版": ver, "コード": m["code"], "銘柄名": m["name"].strip(),
-                "市場": market.get(m["code"], ""), "総合点": int(m["total"]), "ランク": m["rank"],
+                "市場": market.get(m["code"], ""), "総合点": int(m["total"]),
+                "ランク": m["rank"] or rank.get(m["code"], ""),
                 "区分": kubun.get(m["code"], ""), "入口": iriguchi.get(m["code"], ""),
                 "F": int(m["F"]), "T": int(m["T"]),
-                "減点": int(m["gen"].replace("−", "-")), "保留数": int(m["hor"]),
+                "減点": int(m["gen"].replace("−", "-")) if m["gen"] is not None else None,
+                "保留数": int(m["hor"]) if m["hor"] is not None else horyu.get(m["code"]),
             }
             rows.append(cur)
             continue
@@ -79,11 +89,15 @@ def parse(date):
             cur["報告書の終値"] = float(mc.group(2).replace(",", ""))
             cur["報告書の終値の日付"] = mc.group(1)
         c = [x.strip() for x in ln.split("|")]
+        if len(c) > 3 and c[1] == "減点" and cur["減点"] is None:
+            mg = re.fullmatch(r"[-−]?\d+", c[3])
+            if mg:
+                cur["減点"] = int(c[3].replace("−", "-"))
         if len(c) > 3 and c[1][:1] in ITEMS and c[1][:1] not in cur:
             cur[c[1][:1]] = _score(c[3])
     # 点検:12項目そろっているか、F・Tの合計が合うか
     for r in rows:
-        miss = [i for i in ITEMS if r.get(i) is None]
+        miss = [i for i in ITEMS + ["減点", "保留数"] if r.get(i) is None]
         if miss:
             raise ValueError(f"{date} {r['コード']} 項目が読めない: {miss}")
         f, t = sum(r[i] for i in ITEMS[:5]), sum(r[i] for i in ITEMS[5:])
