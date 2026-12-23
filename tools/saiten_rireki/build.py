@@ -146,6 +146,20 @@ def main(d_from="2026-12-05", d_to="9999-12-31"):
                 # 株価の欄が前回と同じなら、出典の文(取得日時を含む)も前回のまま残す
                 if all(row[k] == prev.get(k, "") for k in PRICE_COLS) and prev.get("出典レポート"):
                     row["出典レポート"] = prev["出典レポート"]
+                elif prev.get("出典レポート"):
+                    # 一部の欄だけ増えたとき(例:5営業日後が埋まった)も、値が前回と同じ株価の
+                    # 出典の文(取得日時を含む)は前回のまま残す(2026-12-23 検見)
+                    old_seg = {s.split(":")[0].split("(")[0]: s
+                               for s in prev["出典レポート"].split(" / ")
+                               if s.startswith("採点日終値:") or "営業日後終値(" in s}
+                    col_of = {"採点日終値": "採点日終値", "5営業日後終値": "5営業日後終値",
+                              "20営業日後終値": "20営業日後終値", "60営業日後終値": "60営業日後終値"}
+                    segs = row["出典レポート"].split(" / ")
+                    for i, s in enumerate(segs):
+                        key = s.split(":")[0].split("(")[0]
+                        if key in col_of and key in old_seg and row[col_of[key]] == prev.get(col_of[key], ""):
+                            segs[i] = old_seg[key]
+                    row["出典レポート"] = " / ".join(segs)
             out.append(row)
 
     # 対象外の日付で、前の CSV にあった行は残す
