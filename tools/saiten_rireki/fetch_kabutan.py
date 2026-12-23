@@ -57,6 +57,9 @@ def update(codes, pages=1):
             except subprocess.CalledProcessError:
                 rows = []
             for d, c in rows:
+                prev = data.get((code, d))
+                if prev and prev.get("終値") == f"{c:g}":
+                    continue  # 同じ値なら最初に取った日時と出典を残す(過去の行の出典を書き換えない)
                 data[(code, d)] = {"コード": code, "日付": d, "終値": f"{c:g}", "取得日時": now, "出典URL": url}
             got += len(rows)
         if got == 0:

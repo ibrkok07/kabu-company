@@ -143,13 +143,16 @@ def main(d_from="2026-12-05", d_to="9999-12-31"):
                 for k in PRICE_COLS:
                     if not row[k] and prev.get(k):
                         row[k] = prev[k]
+                # 株価の欄が前回と同じなら、出典の文(取得日時を含む)も前回のまま残す
+                if all(row[k] == prev.get(k, "") for k in PRICE_COLS) and prev.get("出典レポート"):
+                    row["出典レポート"] = prev["出典レポート"]
             out.append(row)
 
     # 対象外の日付で、前の CSV にあった行は残す
     keep = [v for k, v in old.items() if k[0] not in report]
     allrows = sorted(keep + out, key=lambda x: (x["採点日"], -int(x["総合点"]), x["コード"]))
     with CSV_PATH.open("w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=HEADER, extrasaction="ignore")
+        w = csv.DictWriter(f, fieldnames=HEADER, extrasaction="ignore", lineterminator="\n")
         w.writeheader()
         w.writerows(allrows)
     print("書き入れた件数:", report, "合計", sum(report.values()))
