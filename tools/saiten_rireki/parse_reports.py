@@ -12,7 +12,7 @@ ITEMS = ["①", "②", "③", "④", "⑤", "⑥", "⑦", "⑧", "⑨", "⑩", "
 
 HEAD_RE = re.compile(
     r"^### 付録\d+\.\s*(?P<name>.+?)[((](?P<code>[0-9A-Z]{4})[))]\s*総合(?P<total>\d+)点"
-    r"[((]F(?P<F>\d+)・T(?P<T>\d+)(?:・減点(?P<gen>[-−]?\d+))?(?:・保留(?P<hor>\d+))?[))]\s*(?:ランク(?P<rank>[A-D]\+?))?"
+    r"[((]F(?P<F>\d+)・T(?P<T>\d+)(?:・減点(?P<gen>[-−]?\d+))?(?:・保留(?P<hor>\d+))?(?:[・、][^))]*)?[))]\s*(?:ランク(?P<rank>[A-D]\+?))?"
 )
 VER_RE = re.compile(r"使用した採点表[::].*?版(v\d+)")
 CLOSE_RE = re.compile(r"株価の基準[::]\s*(\d{4}-\d{2}-\d{2})\s*終値\s*([\d,]+(?:\.\d+)?)円")
@@ -36,11 +36,14 @@ def parse(date):
     # (2026-12-14 から「入口」列が増えたため、固定の位置では区分がずれる)
     # 2026-12-18 から付録の見出しに減点・保留・ランクが無い形があるため、
     # (2026-12-21 から「F・T・減点」だけで保留が無い見出しもある)
+    # (2026-12-28 から見出しの後ろに「暫定・幅79〜85」「審査で77→76」などの説明が付く形もある)
     # 保留数とランクは1章の表から、減点は付録の「| 減点 |」の行から取る
     market, kubun, iriguchi, horyu, rank = {}, {}, {}, {}, {}
     col = {"市場": 4, "区分": 10}
     for ln in lines:
         c = [x.strip() for x in ln.split("|")]
+        if len(c) > 2:
+            c[2] = c[2].strip("*")  # コードが太字の行(2026-12-28 の 3153)も読む
         if len(c) > 2 and c[1] == "順位":
             col = {name: i for i, name in enumerate(c) if name}
             continue
@@ -78,6 +81,8 @@ def parse(date):
             rows.append(cur)
             continue
         if ln.startswith("### "):
+            if re.match(r"### 付録\d+\..*総合\d+点", ln):  # 銘柄の見出しなのに読めない→黙って抜かさず止める
+                raise ValueError(f"{date} 付録の見出しが読めない: {ln}")
             cur = None
             continue
         if cur is None:
