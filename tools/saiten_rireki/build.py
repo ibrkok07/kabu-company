@@ -6,6 +6,7 @@
 4. out/prices_kabutan.csv(fetch_kabutan.py で取った株探の終値)から、採点日終値と
    5・20・60営業日後の終値・騰落率、同期間の TOPIX(1306 で代用)騰落率を埋める。
    まだ日数がたっていない欄・株価が取れていない欄は空欄のまま(前回入っていた値は消さない)。
+   終値の欄は全部「その日の実際の値」。間に株式分割(splits.csv)があれば、騰落率の計算のときだけそろえる。
 
 使い方:python3 tools/saiten_rireki/build.py [--from 2026-12-05] [--to 2026-12-11]
 """
@@ -18,6 +19,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 import parse_reports  # noqa: E402
+import splits as sp  # noqa: E402
 
 CSV_PATH = ROOT / "data" / "採点履歴.csv"
 ITEMS = parse_reports.ITEMS
@@ -48,16 +50,29 @@ def load_corrections():
 
 
 GOT = {}
+APPROX = {}  # 分割後の値から戻した「実際の値」(端数の分だけずれうる)。{(コード, 日付): (株探の値, 比率)}
 
 
-def load_prices():
+def load_prices(splits):
+    """終値を「その日の実際の値」にそろえて読む。"""
     px = {}
     p = HERE / "out" / "prices_kabutan.csv"
     if p.exists():
         with p.open(encoding="utf-8") as f:
             for r in csv.DictReader(f):
-                px.setdefault(r["コード"], {})[r["日付"]] = float(r["終値"])
-                GOT[(r["コード"], r["日付"])] = r["取得日時"]
+                k = (r["コード"], r["日付"])
+                ratio = sp.tag_ratio(splits.get(k[0], []), r.get(sp.TAG))
+                px.setdefault(k[0], {})[k[1]] = float(r["終値"]) * ratio
+                GOT[k] = r["取得日時"]
+                if ratio != 1:
+                    APPROX[k] = (float(r["終値"]), ratio)
+    for code, ss in splits.items():  # 点検:分割前日の値が splits.csv の実際の値と合うか(基準の取り違えを止める)
+        for s in ss:
+            v = px.get(code, {}).get(s["prev"])
+            if v is None or s["raw"] is None:
+                continue
+            if abs(v - s["raw"]) > (sp.tol(APPROX[(code, s["prev"])][1]) if (code, s["prev"]) in APPROX else 0.05):
+                raise ValueError(f"{code} {s['prev']} の終値 {v:g} が splits.csv の実際の値 {s['raw']:g} と合わない")
     return px
 
 
@@ -79,7 +94,8 @@ def fmt(x):
 def main(d_from="2026-12-05", d_to="9999-12-31"):
     dates = sorted(p.stem.split("_")[1] for p in (ROOT / "reports").glob("screening_*.md"))
     dates = [d for d in dates if d_from <= d <= d_to]
-    corr, px, (hold, sold) = load_corrections(), load_prices(), holdings()
+    splits = sp.load_splits()
+    corr, px, (hold, sold) = load_corrections(), load_prices(splits), holdings()
     cal = sorted(px.get(TOPIX, {}))  # 営業日の暦は 1306 の日足で決める
     old = {}
     if CSV_PATH.exists():
@@ -108,12 +124,16 @@ def main(d_from="2026-12-05", d_to="9999-12-31"):
             assert sum(r[i] for i in ITEMS) + r["減点"] == t, (d, r["コード"])
 
             code, p = r["コード"], px.get(r["コード"], {})
-            c0 = p.get(d)
+            c0, ss = p.get(d), splits.get(code, [])
+            if (code, d) in APPROX and r.get("報告書の終値") is not None \
+                    and abs(c0 - r["報告書の終値"]) <= sp.tol(APPROX[(code, d)][1]):
+                c0 = r["報告書の終値"]  # 分割後の値から戻した値は端数がずれるので、報告書の当時の値を使う
             r["採点日終値"] = c0
             if c0 is not None:
                 same = r.get("報告書の終値") is not None and abs(c0 - r["報告書の終値"]) < 1e-6
                 notes.append(f"採点日終値:株探 kabutan.jp/stock/kabuka?code={code}(取得 {GOT[(code, d)]}"
-                             + ("、報告書の値と一致)" if same else f"、報告書の値{r.get('報告書の終値')}と違う)"))
+                             + ("、報告書の値と一致)" if same else f"、報告書の値{r.get('報告書の終値')}と違う)")
+                             + (f"(株探は分割後の値 {APPROX[(code, d)][0]:g}円。当時の実際の値に戻した)" if (code, d) in APPROX else ""))
             later = [x for x in cal if x > d]
             for n in (5, 20, 60):
                 if len(later) >= n:
@@ -121,13 +141,17 @@ def main(d_from="2026-12-05", d_to="9999-12-31"):
                     cn = p.get(dn)
                     r[f"{n}営業日後終値"] = cn
                     if cn is not None and c0 is not None:
-                        r[f"{n}日後騰落率%"] = pct(c0, cn)
+                        r[f"{n}日後騰落率%"] = pct(c0 / sp.factor(ss, d, dn), cn)
                     if cn is not None:
                         notes.append(f"{n}営業日後終値({dn}):株探 kabutan.jp/stock/kabuka?code={code}"
-                                     f"(取得 {GOT[(code, dn)]})、TOPIXは1306 の同じ日の終値で代用")
+                                     f"(取得 {GOT[(code, dn)]})、TOPIXは1306 の同じ日の終値で代用"
+                                     + (f"(株探は分割後の値 {APPROX[(code, dn)][0]:g}円。当時の値に戻した約の値)" if (code, dn) in APPROX else "")
+                                     + (f"。騰落率は分割({'、'.join(s['ex'] + '権利落ち ' + s['label'] for s in ss if d < s['ex'] <= dn)})を"
+                                        f"そろえ、採点日終値{c0:g}円を{c0 / sp.factor(ss, d, dn):.2f}円に直して計算"
+                                        if c0 is not None and sp.factor(ss, d, dn) != 1 else ""))
                     t0, tn = px[TOPIX].get(d), px[TOPIX].get(dn)
                     if t0 and tn:
-                        r[f"同期間TOPIX{n}日騰落率%"] = pct(t0, tn)
+                        r[f"同期間TOPIX{n}日騰落率%"] = pct(t0 / sp.factor(splits.get(TOPIX, []), d, dn), tn)
             if code in hold:
                 r["オーナーが買ったか"] = "保有中(保有銘柄.md。採点後の新規購入・買い増しの記録なし)"
             elif code in sold:
@@ -143,12 +167,9 @@ def main(d_from="2026-12-05", d_to="9999-12-31"):
                 for k in PRICE_COLS:
                     if not row[k] and prev.get(k):
                         row[k] = prev[k]
-                # 株価の欄が前回と同じなら、出典の文(取得日時を含む)も前回のまま残す
-                if all(row[k] == prev.get(k, "") for k in PRICE_COLS) and prev.get("出典レポート"):
-                    row["出典レポート"] = prev["出典レポート"]
-                elif prev.get("出典レポート"):
-                    # 一部の欄だけ増えたとき(例:5営業日後が埋まった)も、値が前回と同じ株価の
-                    # 出典の文(取得日時を含む)は前回のまま残す(2026-12-23 検見)
+                if prev.get("出典レポート"):
+                    # 値が前回と同じ株価の出典の文(取得日時を含む)は前回のまま残す(2026-12-23 検見)。
+                    # 株価以外のメモ(corrections.csv など)は今の内容にする(2026-12-29)
                     old_seg = {s.split(":")[0].split("(")[0]: s
                                for s in prev["出典レポート"].split(" / ")
                                if s.startswith("採点日終値:") or "営業日後終値(" in s}
@@ -159,6 +180,8 @@ def main(d_from="2026-12-05", d_to="9999-12-31"):
                         key = s.split(":")[0].split("(")[0]
                         if key in col_of and key in old_seg and row[col_of[key]] == prev.get(col_of[key], ""):
                             segs[i] = old_seg[key]
+                    have = {s.split(":")[0].split("(")[0] for s in segs}
+                    segs += [s for k, s in old_seg.items() if k not in have]  # 今回取れなかった株価の出典も残す
                     row["出典レポート"] = " / ".join(segs)
             out.append(row)
 
